@@ -1,0 +1,104 @@
+/* Components dùng chung — link chữ, tiêu đề section, ô gallery, accordion, form, carousel, dialog. */
+@layer component {
+  .c-eyebrow {
+    font-family: var(--font-sans); font-size: 12px; font-weight: 500;
+    letter-spacing: 0.3em; text-transform: uppercase; margin: 0 0 20px;
+  }
+  .c-link {
+    font-family: var(--font-sans); font-size: 13px; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px;
+    display: inline-block;
+  }
+  .c-link:hover { text-decoration-thickness: 2px; }
+  .c-btn {
+    display: inline-block; background: var(--ink); color: var(--cream);
+    font-family: var(--font-sans); font-size: 13px; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none;
+    padding: 17px 38px; border: 1px solid var(--ink); cursor: pointer;
+  }
+  .c-btn:hover { background: transparent; color: var(--ink); }
+  .c-btn--light { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+  .c-btn--light:hover { background: transparent; color: var(--cream); }
+
+  .c-section { padding: var(--section-y) var(--gutter); }
+  .c-narrow { max-width: var(--narrow); margin-inline: auto; text-align: center; }
+  .c-narrow h2 { font-size: clamp(32px, 4.4vw, 52px); margin: 0 0 22px; }
+  .c-narrow p { color: var(--ink-soft); margin: 0 auto 18px; max-width: 640px; }
+  .c-wide { max-width: var(--wide); margin-inline: auto; }
+
+  /* Ô thư viện nụ cười */
+  .c-tile { position: relative; display: block; overflow: hidden; text-decoration: none; background: #DDD5C6; }
+  .c-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 0.6s ease; }
+  .c-tile:hover img { transform: scale(1.04); }
+  .c-tile__pill {
+    position: absolute; left: 50%; bottom: 18px; transform: translate(-50%, 8px);
+    background: var(--ink); color: var(--cream); border-radius: 999px;
+    font-family: var(--font-sans); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    padding: 9px 18px; white-space: nowrap; opacity: 0; transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  .c-tile:hover .c-tile__pill, .c-tile:focus-visible .c-tile__pill { opacity: 1; transform: translate(-50%, 0); }
+  .c-tile__cap {
+    position: absolute; top: 14px; left: 16px; color: #fff;
+    font-family: var(--font-sans); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.45);
+  }
+
+  /* Accordion FAQ (details gốc) */
+  .c-faq { max-width: var(--narrow); margin-inline: auto; text-align: left; }
+  .c-faq details { border-top: 1px solid var(--line); }
+  .c-faq details:last-child { border-bottom: 1px solid var(--line); }
+  .c-faq summary {
+    cursor: pointer; list-style: none; padding: 22px 34px 22px 4px; position: relative;
+    font-size: 20px; font-weight: 500;
+  }
+  .c-faq summary::-webkit-details-marker { display: none; }
+  .c-faq summary::after { content: "+"; position: absolute; right: 6px; top: 20px; font-size: 24px; font-weight: 300; }
+  .c-faq details[open] summary::after { content: "–"; }
+  .c-faq details p { margin: 0; padding: 0 4px 24px; color: var(--ink-soft); }
+
+  /* Form kiểu editorial: chỉ gạch chân */
+  .c-form { display: grid; gap: 26px; text-align: left; }
+  .c-form label {
+    display: block; font-family: var(--font-sans); font-size: 11.5px; font-weight: 500;
+    letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .c-form input, .c-form select, .c-form textarea {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+    padding: 10px 2px; font-family: var(--font-serif); font-size: 17.5px; color: inherit;
+    border-radius: 0;
+  }
+  .c-form input:focus, .c-form select:focus, .c-form textarea:focus {
+    outline: none; border-bottom-color: currentColor;
+  }
+  .c-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  @media (max-width: 640px) { .c-form__row { grid-template-columns: 1fr; } }
+
+  /* Carousel trước/sau */
+  .c-carousel { position: relative; overflow: hidden; background: #DDD5C6; }
+  .c-carousel__track { display: flex; transition: transform 0.45s ease; }
+  .c-carousel__track img { width: 100%; flex: 0 0 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .c-carousel__btn {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+    background: rgba(10, 10, 10, 0.72); color: var(--cream); font-size: 20px; line-height: 1;
+  }
+  .c-carousel__btn--prev { left: 14px; }
+  .c-carousel__btn--next { right: 14px; }
+  .c-carousel__count {
+    position: absolute; right: 16px; bottom: 12px; color: #fff;
+    font-family: var(--font-sans); font-size: 11.5px; letter-spacing: 0.14em;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.5);
+  }
+
+  /* Dialog thông báo */
+  .c-dialog { border: 0; padding: 0; max-width: min(520px, calc(100vw - 40px)); background: var(--paper); color: var(--ink); }
+  .c-dialog::backdrop { background: rgba(10, 10, 10, 0.55); }
+  .c-dialog__inner { padding: 44px 40px 38px; text-align: center; position: relative; }
+  .c-dialog__inner h2 { font-size: 28px; margin: 0 0 12px; }
+  .c-dialog__inner p { color: var(--ink-soft); margin: 0; }
+  .c-dialog__close {
+    position: absolute; top: 10px; right: 14px; background: none; border: 0;
+    font-size: 22px; cursor: pointer; padding: 6px; line-height: 1;
+  }
+}

@@ -21,7 +21,20 @@ window.TEMPLATES = [
     sections: ["announcement bar", "header + mega menu", "hero chia đôi + lưới 3x3", "lưới 10 danh mục", "editorial video", "câu chuyện thương hiệu", "footer + newsletter", "thẻ sản phẩm + lọc + giỏ", "gallery sản phẩm + chọn màu/size", "giỏ hàng tính tiền thật", "FAQ accordion", "form liên hệ"],
     previewPc: "thoi-trang-01/preview-pc.png",
     previewUrl: "thoi-trang-01/dist/index.html",
-    perf: "CSS 3,9 KB gzip · JS 4 KB · ảnh hero 210 KB",
+    perf: "QA 100/100 · CSS 3,9 KB gzip · JS 4 KB · ảnh hero 133 KB",
+    status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
+  },
+  {
+    slug: "nha-khoa-01",
+    name: "Nha khoa 01 — Aesthetic Editorial",
+    category: "nha-khoa",
+    tone: "Kem ấm · đen trắng · editorial",
+    hasShop: false,
+    pages: ["Trang chủ", "Dịch vụ", "Chi tiết dịch vụ", "Thư viện nụ cười", "Case nụ cười", "Về chúng tôi", "Đặt lịch tư vấn", "Hỗ trợ / FAQ"],
+    sections: ["hero toàn màn hình", "dropdown đen + menu phủ toàn màn", "3 giá trị cốt lõi", "thư viện trước/sau + carousel case", "quy trình 3 bước nền đen", "trích dẫn sáng lập", "lưới báo chí", "form đặt lịch 2 cơ sở", "FAQ accordion", "footer đen căn giữa"],
+    previewPc: "nha-khoa-01/preview-pc.png",
+    previewUrl: "nha-khoa-01/dist/index.html",
+    perf: "QA 100/100 · CSS ~5 KB gzip · ảnh hero 135 KB",
     status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
   },
   // Ví dụ một mục hoàn chỉnh (xoá comment để dùng khi có mẫu thật):

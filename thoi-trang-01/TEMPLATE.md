@@ -13,7 +13,7 @@
 - **Nguồn cảm hứng:** https://www.sezane.com (chỉ lấy bố cục/ý tưởng, đã thiết kế lại nội dung) — lý do chọn: xem `docs/research/CHON-SITE.md`
 - **Ảnh preview:** `preview-pc.png` (1440), `preview-sp.png` (375) — đặt trong thư mục mẫu
 - **Đường dẫn preview:** `templates/<slug>/dist/index.html`
-- **Hiệu năng (đo trên dist/):** Lighthouse Perf / A11y / BP / SEO — LCP — CLS — JS gzip
+- **Hiệu năng (đo trên dist/):** QA tự động 100/100 — Đạt (07/12/2026, qa/reports/thoi-trang-01.md).
 - **Validator HTML5:** 0 lỗi (ngày đo: …)
 - **Ghi chú tích hợp admin:** section nào map sang dữ liệu động nào (sản phẩm, bài viết, bảng giá…)
 - **Trạng thái:** sẵn sàng cho khách chọn (hoàn thành 05/12/2026 — QA tại docs/research/PERF_BASELINE.md; còn chờ kết quả W3C validator)

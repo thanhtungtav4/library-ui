@@ -1,0 +1,18 @@
+/* Design tokens — AURA Aesthetic: kem ấm / gần-đen / trắng, điểm nhấn xanh xám nhạt. */
+@layer tokens {
+  :root {
+    --cream: #F6F1E8;
+    --paper: #FDFBF7;
+    --ink: #0A0A0A;
+    --ink-soft: #45413A;
+    --accent: #9FB8C8;
+    --line: rgba(10, 10, 10, 0.16);
+    --line-light: rgba(246, 241, 232, 0.28);
+    --font-serif: "Playfair Display", "Times New Roman", serif;
+    --font-sans: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
+    --narrow: 780px;
+    --wide: 1280px;
+    --gutter: clamp(20px, 5vw, 64px);
+    --section-y: clamp(84px, 11vw, 148px);
+  }
+}

@@ -1,0 +1,36 @@
+/* Footer — nền đen, căn giữa: mantra, logo, địa điểm, social, bản quyền. */
+@layer layout {
+  .l-footer { background: var(--ink); color: var(--cream); text-align: center; padding: 92px var(--gutter) 40px; }
+  .l-footer__mantra {
+    font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.34em;
+    text-transform: uppercase; color: rgba(246, 241, 232, 0.7); margin: 0 0 26px;
+  }
+  .l-footer .c-logo__word { font-size: 54px; }
+  .l-footer__press { margin: 26px auto 0; max-width: 560px; font-size: 16.5px; color: rgba(246, 241, 232, 0.85); }
+  .l-footer__press a { text-underline-offset: 4px; }
+  .l-footer__places {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 72px;
+    margin: 58px auto 0; max-width: 900px;
+  }
+  .l-footer__place h3 {
+    font-family: var(--font-sans); font-size: 12.5px; letter-spacing: 0.22em;
+    text-transform: uppercase; font-weight: 500; margin: 0 0 10px;
+  }
+  .l-footer__place p { margin: 0; font-size: 16px; line-height: 1.65; color: rgba(246, 241, 232, 0.85); }
+  .l-footer__place a { text-decoration: none; }
+  .l-footer__place a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .l-footer__social {
+    display: flex; justify-content: center; gap: 30px; margin: 52px 0 0; padding: 0; list-style: none;
+  }
+  .l-footer__social a {
+    font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.18em;
+    text-transform: uppercase; text-decoration: none; color: rgba(246, 241, 232, 0.85);
+  }
+  .l-footer__social a:hover { color: var(--cream); }
+  .l-footer__base {
+    margin-top: 58px; padding-top: 24px; border-top: 1px solid var(--line-light);
+    font-family: var(--font-sans); font-size: 12px; color: rgba(246, 241, 232, 0.6);
+    display: flex; flex-wrap: wrap; gap: 8px 26px; justify-content: center;
+  }
+  .l-footer__base a { color: inherit; }
+}

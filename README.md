@@ -46,6 +46,9 @@ library-ui/
 4. Điền `<slug>/TEMPLATE.md`.
 5. Thêm 1 mục vào mảng `window.TEMPLATES` trong `assets/js/templates.js` (có mục ví dụ đã comment sẵn).
 6. Mở lại gallery, kiểm tra card hiện đúng, nút Preview mở được `dist/` của mẫu.
+7. **QA/QC bắt buộc:** chạy `python3 qa/qa_check.py <slug>` — mẫu chỉ được ghi "sẵn sàng"
+   khi đạt ≥ 90 điểm (hoặc 75–89 kèm lưu ý ghi rõ trong TEMPLATE.md), cộng lớp kiểm thủ công
+   trong `qa/QA-CHECKLIST.md` (xem preview bằng mắt, bấm thử tương tác bằng trình duyệt thật).
 
 ## Ngành trong kho
 
