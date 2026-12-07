@@ -38,6 +38,7 @@
     padding: 9px 18px; white-space: nowrap; opacity: 0; transition: opacity 0.25s ease, transform 0.25s ease;
   }
   .c-tile:hover .c-tile__pill, .c-tile:focus-visible .c-tile__pill { opacity: 1; transform: translate(-50%, 0); }
+  .c-tile--pair img { aspect-ratio: 1 / 1; }
   .c-tile__cap {
     position: absolute; top: 14px; left: 16px; color: #fff;
     font-family: var(--font-sans); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;

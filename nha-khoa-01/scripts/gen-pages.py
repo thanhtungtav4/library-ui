@@ -64,6 +64,9 @@ def faq(items):
 def tile(img, alt, cap):
     return f'<a class="c-tile" href="ca-nu-cuoi.html"><img src="assets/images/{img}" alt="{alt}" width="800" height="1200" loading="lazy" decoding="async"><span class="c-tile__cap">{cap}</span><span class="c-tile__pill">Xem câu chuyện</span></a>'
 
+def pair_tile(img, alt, cap):
+    return f'<a class="c-tile c-tile--pair" href="ca-nu-cuoi.html"><img src="assets/images/{img}" alt="{alt}" width="800" height="800" loading="lazy" decoding="async"><span class="c-tile__cap">{cap}</span><span class="c-tile__pill">Xem câu chuyện</span></a>'
+
 # ---------- DỊCH VỤ (hub) ----------
 services = [
     ("Dán sứ Veneer", "Mặt sứ mỏng chế tác thủ công, bảo tồn tối đa răng thật — dịch vụ được tìm kiếm nhiều nhất tại AURA."),
@@ -152,15 +155,15 @@ main_detail = f"""<main id="main">
 
 # ---------- THƯ VIỆN NỤ CƯỜI ----------
 tiles = "\n          ".join([
-    tile("smile-1.jpg", "Nụ cười sau điều trị — khách hàng nữ", "Nữ · Veneer"),
-    tile("smile-2.jpg", "Nụ cười sau điều trị — khách hàng nam", "Nam · Thiết kế nụ cười"),
-    tile("smile-3.jpg", "Nụ cười sau điều trị — khách hàng nữ trung niên", "Nữ · Phục hình"),
-    tile("founder.jpg", "Chân dung trong studio AURA", "Studio · Editorial"),
-    tile("doctor-2.jpg", "Bác sĩ AURA trong phòng khám", "Đội ngũ · AURA"),
-    tile("veneer.jpg", "Mặt sứ trên mẫu hàm", "Lab · Thủ công"),
-    tile("ceramist.jpg", "Nghệ nhân lab đang làm việc", "Lab · Chế tác"),
-    tile("sketchbook.jpg", "Phác thảo thiết kế nụ cười", "Thiết kế · Vẽ tay"),
-    tile("hero.jpg", "Nghệ nhân vẽ tay mặt sứ", "Lab · Vẽ tay"),
+    pair_tile("pair-1.jpg", "Cặp trước/sau: nụ cười ố vàng và nụ cười trắng đều sau veneer", "Trước / Sau · Veneer"),
+    pair_tile("pair-2.jpg", "Cặp chân dung trước/sau của khách hàng nữ", "Trước / Sau · Chân dung"),
+    pair_tile("pair-3.jpg", "Cặp trước/sau: răng nhiễm màu có khe thưa và hàm răng thẳng trắng", "Trước / Sau · Nam"),
+    pair_tile("pair-4.jpg", "Cặp trước/sau: phục hình cho khách hàng nữ trung niên", "Trước / Sau · Phục hình"),
+    pair_tile("pair-5.jpg", "Cặp chân dung trước/sau của khách hàng nam trên nền đen", "Trước / Sau · Chân dung"),
+    pair_tile("pair-6.jpg", "Cặp trước/sau: khe thưa răng cửa và nụ cười khép kín sau veneer", "Trước / Sau · Veneer"),
+    pair_tile("pair-1.jpg", "Cặp trước/sau: nụ cười ố vàng và nụ cười trắng đều sau veneer", "Trước / Sau · Veneer"),
+    pair_tile("pair-3.jpg", "Cặp trước/sau: răng nhiễm màu có khe thưa và hàm răng thẳng trắng", "Trước / Sau · Nam"),
+    pair_tile("pair-6.jpg", "Cặp trước/sau: khe thưa răng cửa và nụ cười khép kín sau veneer", "Trước / Sau · Veneer"),
 ])
 main_gallery = f"""<main id="main">
     <section class="p-head">
@@ -181,7 +184,7 @@ main_gallery = f"""<main id="main">
 # ---------- CASE NỤ CƯỜI ----------
 def carousel(cid, imgs):
     slides = "\n              ".join(
-        f'<img src="assets/images/{src}" alt="{alt}" width="800" height="1200" loading="lazy" decoding="async">' for src, alt in imgs)
+        f'<img src="assets/images/{src}" alt="{alt}" width="1000" height="666" loading="lazy" decoding="async">' for src, alt in imgs)
     return f"""<div class="c-carousel" data-carousel id="{cid}">
             <div class="c-carousel__track" data-track>
               {slides}
@@ -205,11 +208,11 @@ main_case = f"""<main id="main">
       <div class="p-case__shots u-mt">
         <figure>
           <figcaption>Trước điều trị</figcaption>
-          {carousel("before", [("smile-1.jpg", "Nụ cười trước điều trị — góc chính diện"), ("smile-3.jpg", "Nụ cười trước điều trị — góc nghiêng")])}
+          {carousel("before", [("case-before.jpg", "Cận cảnh nụ cười trước điều trị"), ("smile-3.jpg", "Chân dung trước điều trị")])}
         </figure>
         <figure>
           <figcaption>Sau điều trị</figcaption>
-          {carousel("after", [("smile-1.jpg", "Nụ cười sau điều trị — góc chính diện"), ("smile-2.jpg", "Nụ cười sau điều trị — góc nghiêng")])}
+          {carousel("after", [("case-after.jpg", "Cận cảnh nụ cười sau điều trị veneer"), ("smile-1.jpg", "Chân dung sau điều trị")])}
         </figure>
       </div>
       <p class="p-note">Ảnh minh hoạ cho giao diện mẫu; ảnh ca thật sẽ được thay khi tích hợp và có sự đồng ý của khách hàng.</p>
@@ -235,7 +238,7 @@ main_about = f"""<main id="main">
       <h1>TRẢI NGHIỆM AURA</h1>
       <p>AURA Aesthetic ra đời từ một niềm tin đơn giản: đi nha khoa có thể là một trải nghiệm đẹp — yên tĩnh, riêng tư và đầy cảm hứng như bước vào một phòng trưng bày nghệ thuật.</p>
     </section>
-    <div class="p-fullimg"><img src="assets/images/interior.jpg" alt="Không gian nội thất gỗ tối yên tĩnh của phòng khám AURA" width="1280" height="853" fetchpriority="high" decoding="async"></div>
+    <div class="p-fullimg"><img src="assets/images/lounge.jpg" alt="Không gian nội thất gỗ tối yên tĩnh của phòng khám AURA" width="1280" height="853" fetchpriority="high" decoding="async"></div>
     <section class="c-section">
       <div class="c-wide p-split">
         <div>
