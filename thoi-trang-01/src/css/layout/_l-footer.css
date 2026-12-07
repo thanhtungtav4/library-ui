@@ -1,0 +1,33 @@
+@layer layout {
+  .l-footer { background: var(--color-cream); padding: var(--space-5) clamp(1rem, 3vw, 2.5rem) var(--space-3); margin-top: 0; }
+  .l-footer__inner { max-width: 1600px; margin-inline: auto; }
+  .l-footer__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .l-footer__col h3 { font-family: var(--font-sans); font-size: .74rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; margin-bottom: 1rem; }
+  .l-footer__col li { margin-block: .45rem; }
+  .l-footer__col a { text-decoration: none; font-size: .92rem; }
+  .l-footer__col a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  .p-newsletter { max-width: 560px; margin: var(--space-5) auto 0; text-align: center; }
+  .p-newsletter h2 { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: .12em; text-transform: uppercase; font-family: var(--font-sans); font-weight: 500; font-size: 1rem; letter-spacing: .3em; }
+  .p-newsletter p { color: var(--color-muted); margin-top: .6rem; }
+  .p-newsletter form { display: grid; gap: .7rem; margin-top: 1.4rem; }
+  .p-newsletter input {
+    font: inherit; padding: .8rem 1rem; border: 1px solid var(--color-line);
+    background: var(--color-bg); border-radius: 0; width: 100%;
+  }
+  .p-newsletter input:user-invalid { border-color: var(--color-red); }
+  .l-footer__country { text-align: center; margin-top: var(--space-4); color: var(--color-muted); font-size: .85rem; }
+  .l-footer__legal { text-align: center; margin-top: .5rem; color: var(--color-muted); }
+
+  .c-to-top {
+    position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: var(--z-header);
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--color-ink); color: var(--color-bg); font-size: 1.1rem;
+    display: grid; place-items: center; opacity: 0; pointer-events: none; transition: opacity .3s;
+  }
+  .c-to-top.is-visible { opacity: 1; pointer-events: auto; }
+
+  @media (width < 768px) {
+    .l-footer__cols { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
+  }
+}

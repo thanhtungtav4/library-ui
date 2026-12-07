@@ -1,0 +1,55 @@
+@layer component {
+  .c-button {
+    display: inline-block; padding: .85rem 2rem; cursor: pointer;
+    background: var(--color-ink); color: var(--color-bg);
+    font-size: .76rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid var(--color-ink); text-align: center;
+  }
+  .c-button:hover { background: transparent; color: var(--color-ink); }
+  .c-button--light { background: var(--color-bg); color: var(--color-ink); border-color: var(--color-bg); }
+  .c-button--light:hover { background: transparent; color: var(--color-bg); }
+
+  .c-text-link { font-size: .78rem; letter-spacing: .26em; text-transform: uppercase; text-underline-offset: 6px; }
+
+  .c-chip {
+    padding: .5rem 1.1rem; border: 1px solid var(--color-line); border-radius: 999px;
+    font-size: .8rem; letter-spacing: .06em; background: var(--color-bg);
+  }
+  .c-chip.is-active { background: var(--color-ink); color: var(--color-bg); border-color: var(--color-ink); }
+
+  .c-product { display: flex; flex-direction: column; gap: .45rem; }
+  .c-product__media { position: relative; overflow: hidden; background: var(--color-cream); }
+  .c-product__media img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center top; transition: scale .6s ease; }
+  .c-product__media img.is-center { object-position: center; }
+  .c-product:hover .c-product__media img { scale: 1.04; }
+  .c-product__badge {
+    position: absolute; top: .7rem; left: .7rem; background: var(--color-bg);
+    font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; padding: .25rem .6rem;
+  }
+  .c-product__name { font-family: var(--font-sans); font-size: .95rem; font-weight: 400; }
+  .c-product__price { font-size: .92rem; }
+  .c-product__colors { display: flex; align-items: center; gap: .35rem; color: var(--color-muted); font-size: .8rem; }
+  .c-swatch { width: 13px; height: 13px; border-radius: 50%; border: 1px solid var(--color-line); display: inline-block; }
+  .c-swatch--red { background: var(--color-red); }
+  .c-swatch--cobalt { background: var(--color-cobalt); }
+  .c-swatch--forest { background: var(--color-forest); }
+  .c-swatch--ink { background: var(--color-ink); }
+  .c-swatch--earth { background: var(--color-earth); }
+  .c-swatch--cream { background: var(--color-cream-dark); }
+  .c-swatch--camel { background: #b08a5a; }
+  .c-swatch--muted { background: var(--color-muted); }
+  .c-product__add {
+    margin-top: .3rem; align-self: flex-start; padding: .55rem 1.2rem;
+    border: 1px solid var(--color-ink); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+  }
+  .c-product__add:hover { background: var(--color-ink); color: var(--color-bg); }
+  .c-product[hidden] { display: none; }
+
+  .c-dialog { border: 0; padding: 0; max-width: min(680px, 94vw); width: 100%; background: var(--color-bg); }
+  .c-dialog::backdrop { background: rgb(20 18 16 / .55); }
+  .c-dialog__inner { padding: 2rem; }
+  .c-dialog__close { float: right; font-size: 1.2rem; padding: .3rem; }
+  .c-dialog--menu { max-width: min(420px, 92vw); margin-left: 0; height: 100%; max-height: 100dvh; }
+  .c-dialog--menu nav li { margin-block: .7rem; }
+  .c-dialog--menu nav a { text-decoration: none; font-size: .85rem; letter-spacing: .2em; text-transform: uppercase; }
+}

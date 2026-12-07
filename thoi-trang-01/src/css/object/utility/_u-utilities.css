@@ -1,0 +1,11 @@
+@layer utility {
+  .u-visually-hidden {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .u-skip-link {
+    position: absolute; left: 1rem; top: -100px; z-index: 400;
+    background: var(--color-ink); color: var(--color-bg); padding: .6rem 1rem; text-decoration: none;
+  }
+  .u-skip-link:focus { top: 1rem; }
+}

@@ -1,0 +1,24 @@
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    color: var(--color-ink);
+    background: var(--color-bg);
+    line-height: 1.7;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+  }
+  h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.2; text-wrap: balance; }
+  /* height:auto để thuộc tính height trong HTML không ghi đè aspect-ratio */
+  img { height: auto; }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
+  section { scroll-margin-top: calc(var(--header-height) + 12px); }
+  .c-eyebrow {
+    font-size: .72rem; letter-spacing: .28em; text-transform: uppercase; font-weight: 500;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}

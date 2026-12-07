@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kho Giao Diện — Chọn mẫu website</title>
+  <meta name="description" content="Kho giao diện website HTML thuần: chọn mẫu theo ngành, xem preview trực tiếp, chốt mẫu rồi tích hợp admin.">
+  <meta property="og:title" content="Kho Giao Diện — Chọn mẫu website">
+  <meta property="og:description" content="Chọn mẫu theo ngành, xem preview trực tiếp, chốt mẫu rồi tích hợp admin.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/templates.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="u-skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+
+  <header class="l-header">
+    <div class="l-container l-header__inner">
+      <p class="l-header__brand">Kho Giao Diện</p>
+      <nav aria-label="Điều hướng chính">
+        <ul class="l-header__nav">
+          <li><a href="#mau">Mẫu giao diện</a></li>
+          <li><a href="#nganh">Theo ngành</a></li>
+          <li><a href="#quy-trinh">Quy trình</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="l-main">
+    <section class="p-hero" aria-labelledby="p-hero-title">
+      <div class="l-container">
+        <h1 id="p-hero-title" class="p-hero__title">Chọn một mẫu, xem trực tiếp, chốt là triển khai</h1>
+        <p class="p-hero__lead">Mỗi mẫu là một website HTML hoàn chỉnh, dựng theo chuẩn tốc độ cao. Bạn chọn mẫu ưng ý, chúng tôi thay nội dung của bạn vào và tích hợp phần quản trị (admin) để bạn tự cập nhật.</p>
+        <dl class="p-hero__stats">
+          <div><dt>Số mẫu sẵn sàng</dt><dd data-stat="total">0</dd></div>
+          <div><dt>Ngành phục vụ</dt><dd data-stat="categories">5</dd></div>
+          <div><dt>Chuẩn tốc độ</dt><dd>Lighthouse ≥ 95</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="nganh" class="p-categories" aria-labelledby="p-categories-title">
+      <div class="l-container">
+        <h2 id="p-categories-title">Mẫu theo ngành</h2>
+        <ul class="c-cat-grid" data-cat-grid>
+          <!-- main.js điền thẻ ngành + số mẫu từ templates.js -->
+        </ul>
+      </div>
+    </section>
+
+    <section id="mau" class="p-gallery" aria-labelledby="p-gallery-title">
+      <div class="l-container">
+        <h2 id="p-gallery-title">Tất cả mẫu</h2>
+
+        <div class="p-gallery__tools">
+          <div class="c-filter" role="group" aria-label="Lọc theo ngành" data-filter>
+            <button type="button" class="c-filter__btn is-active" data-filter-btn="all">Tất cả</button>
+            <button type="button" class="c-filter__btn" data-filter-btn="nha-khoa">Nha khoa / Spa</button>
+            <button type="button" class="c-filter__btn" data-filter-btn="shop">Shop / WooCommerce</button>
+            <button type="button" class="c-filter__btn" data-filter-btn="dich-vu">Dịch vụ địa phương</button>
+            <button type="button" class="c-filter__btn" data-filter-btn="thuc-pham">Thực phẩm / Đặc sản</button>
+            <button type="button" class="c-filter__btn" data-filter-btn="doanh-nghiep">Doanh nghiệp / Landing</button>
+          </div>
+          <label class="c-search">
+            <span class="u-visually-hidden">Tìm mẫu</span>
+            <input type="search" name="q" placeholder="Tìm theo tên mẫu, section…" data-search autocomplete="off">
+          </label>
+        </div>
+
+        <ul class="c-card-grid" data-card-grid>
+          <!-- main.js điền thẻ mẫu từ templates.js -->
+        </ul>
+        <p class="p-gallery__empty" data-empty hidden>Chưa có mẫu nào khớp. Các mẫu đầu tiên đang được dựng theo chuẩn của kho và sẽ xuất hiện tại đây.</p>
+      </div>
+    </section>
+
+    <section id="quy-trinh" class="p-process" aria-labelledby="p-process-title">
+      <div class="l-container">
+        <h2 id="p-process-title">Từ chọn mẫu tới website chạy thật</h2>
+        <ol class="p-process__steps">
+          <li><strong>Chọn mẫu</strong> — xem preview trực tiếp, chốt mẫu theo ngành của bạn.</li>
+          <li><strong>Thay nội dung</strong> — logo, màu thương hiệu, chữ và hình ảnh của bạn thay vào mẫu.</li>
+          <li><strong>Tích hợp admin</strong> — gắn phần quản trị để bạn tự sửa nội dung, sản phẩm, bài viết.</li>
+          <li><strong>Bàn giao</strong> — kiểm tra tốc độ và hiển thị trên điện thoại/máy tính trước khi giao.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="l-footer">
+    <div class="l-container">
+      <p><small>Kho Giao Diện — các mẫu được thiết kế lại từ bố cục tham khảo, nội dung và hình ảnh thuộc về từng khách hàng.</small></p>
+    </div>
+  </footer>
+
+  <dialog class="c-dialog" data-dialog aria-labelledby="dialog-title">
+    <form method="dialog" class="c-dialog__close-form">
+      <button type="submit" class="c-dialog__close" aria-label="Đóng">Đóng ✕</button>
+    </form>
+    <h2 id="dialog-title" data-dialog-title></h2>
+    <p data-dialog-meta></p>
+    <h3>Các trang</h3>
+    <p data-dialog-pages></p>
+    <h3>Các section</h3>
+    <p data-dialog-sections></p>
+    <h3>Hiệu năng</h3>
+    <p data-dialog-perf></p>
+    <p><a class="c-button c-button--primary" data-dialog-preview href="#">Xem preview trực tiếp</a></p>
+  </dialog>
+</body>
+</html>

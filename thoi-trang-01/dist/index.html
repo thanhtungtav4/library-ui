@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier An — Thời trang nữ phong cách Paris</title>
+  <meta name="description" content="Mẫu giao diện boutique thời trang nữ: bộ sưu tập, danh mục và lookbook theo phong cách Paris thanh lịch.">
+  <meta property="og:title" content="Atelier An — Thời trang nữ phong cách Paris">
+  <meta property="og:description" content="Boutique thời trang nữ: bộ sưu tập mới, danh mục và lookbook.">
+  <meta property="og:type" content="website">
+  <link rel="preload" as="image" href="assets/images/hero-main.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="u-skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+
+  <div class="p-announce">
+    <p>Miễn phí giao hàng cho đơn từ 2.000.000₫ trong nước và từ 250$ với đơn quốc tế.</p>
+    <button type="button" class="p-announce__close" data-announce-close aria-label="Đóng thông báo">✕</button>
+  </div>
+
+  <header class="l-header">
+    <div class="l-header__inner">
+      <button type="button" class="l-header__burger" data-menu-open aria-label="Mở menu">☰</button>
+      <a class="l-header__logo" href="index.html">ATELIER&nbsp;AN</a>
+      <nav class="l-header__nav" aria-label="Điều hướng chính">
+        <ul>
+          <li data-mega-trigger><a href="shop.html">Cửa hàng</a></li>
+          <li><a href="shop.html">Quà tặng</a></li>
+          <li><a href="lookbook.html">Bộ sưu tập</a></li>
+          <li><a href="shop.html">Bán chạy</a></li>
+          <li><a href="shop.html">Cuối mùa</a></li>
+          <li><a href="ve-chung-toi.html">Về chúng tôi</a></li>
+        </ul>
+      </nav>
+      <div class="l-header__utils">
+        <a href="shop.html" class="u-desktop">Tìm kiếm</a>
+        <a href="#" class="u-desktop">Tài khoản</a>
+        <a href="gio-hang.html">Giỏ<span class="l-header__bag-count" data-bag-count></span></a>
+        <span class="u-desktop">VN / VND</span>
+      </div>
+    </div>
+    <div class="p-mega" aria-label="Menu cửa hàng">
+      <div class="p-mega__grid">
+        <nav aria-label="Nổi bật">
+          <h3>Nổi bật</h3>
+          <ul>
+            <li><a href="shop.html">Hàng mới về</a></li>
+            <li><a href="shop.html">Bán chạy nhất</a></li>
+            <li><a href="shop.html">Gợi ý quà tặng</a></li>
+            <li><a href="shop.html">Cuối mùa</a></li>
+            <li><a href="shop.html">Thẻ quà tặng</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Quần áo">
+          <h3>Quần áo</h3>
+          <ul>
+            <li><a href="shop.html">Tất cả quần áo</a></li>
+            <li><a href="shop.html">Áo kiểu</a></li>
+            <li><a href="shop.html">Áo len</a></li>
+            <li><a href="shop.html">Váy &amp; jumpsuit</a></li>
+            <li><a href="shop.html">Quần &amp; jeans</a></li>
+            <li><a href="shop.html">Áo khoác</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Giày và túi">
+          <h3>Giày &amp; Túi</h3>
+          <ul>
+            <li><a href="shop.html">Tất cả giày</a></li>
+            <li><a href="shop.html">Bốt &amp; giày cổ cao</a></li>
+            <li><a href="shop.html">Búp bê &amp; mọi</a></li>
+            <li><a href="shop.html">Tất cả túi da</a></li>
+            <li><a href="shop.html">Ví &amp; đồ da nhỏ</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Trang sức">
+          <h3>Trang sức</h3>
+          <ul>
+            <li><a href="shop.html">Tất cả trang sức</a></li>
+            <li><a href="shop.html">Nhẫn</a></li>
+            <li><a href="shop.html">Khuyên tai</a></li>
+            <li><a href="shop.html">Dây chuyền</a></li>
+            <li><a href="shop.html">Vòng tay</a></li>
+          </ul>
+        </nav>
+        <figure class="p-mega__image">
+          <img src="assets/images/leather-bag.jpg" alt="Túi da nâu trong bộ sưu tập mới" width="1100" height="2200" loading="lazy" decoding="async">
+          <figcaption>Hàng mới — Mua ngay</figcaption>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="c-dialog c-dialog--menu" data-menu-dialog aria-label="Menu">
+    <div class="c-dialog__inner">
+      <button type="button" class="c-dialog__close" data-dialog-close aria-label="Đóng menu">✕</button>
+      <nav aria-label="Menu di động">
+        <ul>
+          <li><a href="shop.html">Cửa hàng</a></li>
+          <li><a href="shop.html">Quà tặng</a></li>
+          <li><a href="lookbook.html">Bộ sưu tập</a></li>
+          <li><a href="shop.html">Bán chạy</a></li>
+          <li><a href="shop.html">Cuối mùa</a></li>
+          <li><a href="ve-chung-toi.html">Về chúng tôi</a></li>
+          <li><a href="#">Tài khoản</a></li>
+          <li><a href="ho-tro.html">Trợ giúp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <section class="p-hero" aria-label="Bộ sưu tập nổi bật">
+      <a class="p-hero__main" href="shop.html">
+        <img src="assets/images/hero-main.jpg" alt="Người mẫu mặc áo len đỏ và quần da nâu" width="1100" height="1650" fetchpriority="high" decoding="async">
+        <span class="p-hero__main-text">
+          <h1 class="p-hero__brand">ATELIER AN</h1>
+          <span class="c-eyebrow">Gợi ý quà tặng</span>
+        </span>
+      </a>
+      <div class="p-hero__grid" aria-hidden="false">
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/editorial-coat.jpg" alt="" width="1100" height="2200" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/leather-bag.jpg" alt="" width="1100" height="2200" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/black-dress.jpg" alt="" width="1100" height="1650" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img class="is-top" src="assets/images/black-dress.jpg" alt="" width="1100" height="1650" decoding="async"></a>
+        <a class="p-hero__cell p-hero__cell--panel" href="shop.html">
+          <span><span class="p-hero__panel-title">BST THU ĐÔNG</span><br><span class="c-eyebrow">Gợi ý quà tặng</span></span>
+        </a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/hero-main.jpg" alt="" width="1100" height="1650" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/leather-bag.jpg" alt="" width="1100" height="2200" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/editorial-coat.jpg" alt="" width="1100" height="2200" decoding="async"></a>
+        <a class="p-hero__cell" href="shop.html"><img src="assets/images/hero-main.jpg" alt="" width="1100" height="1650" decoding="async"></a>
+      </div>
+    </section>
+
+    <section class="p-categories" aria-label="Danh mục sản phẩm">
+      <h2 class="u-visually-hidden">Danh mục sản phẩm</h2>
+      <ul>
+        <li class="p-category"><a href="shop.html"><img src="assets/images/black-dress.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span class="p-category__name">Áo kiểu</span></a></li>
+        <li class="p-category"><a href="shop.html"><img src="assets/images/leather-bag.jpg" alt="" width="1100" height="2200" loading="lazy" decoding="async"><span class="p-category__name">Đồ da</span></a></li>
+        <li class="p-category p-category--panel p-category--cobalt"><a href="shop.html"><span class="p-category__name">Áo len</span></a></li>
+        <li class="p-category"><a href="shop.html"><img src="assets/images/editorial-coat.jpg" alt="" width="1100" height="2200" loading="lazy" decoding="async"><span class="p-category__name">Áo khoác</span></a></li>
+        <li class="p-category p-category--panel p-category--earth"><a href="shop.html"><span class="p-category__name">Giày</span></a></li>
+        <li class="p-category p-category--panel p-category--red"><a href="shop.html"><span class="p-category__name">Trang sức</span></a></li>
+        <li class="p-category"><a href="shop.html"><img src="assets/images/black-dress.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span class="p-category__name">Váy</span></a></li>
+        <li class="p-category p-category--panel p-category--forest"><a href="shop.html"><span class="p-category__name">Khăn</span></a></li>
+        <li class="p-category"><a href="shop.html"><img src="assets/images/hero-main.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span class="p-category__name">Quần &amp; chân váy</span></a></li>
+        <li class="p-category p-category--panel p-category--cream"><a href="shop.html"><span class="p-category__name">Trẻ em</span></a></li>
+      </ul>
+    </section>
+
+    <section class="p-editorial" aria-label="Phim giới thiệu bộ sưu tập">
+      <img src="assets/images/editorial-coat.jpg" alt="Người mẫu mặc áo khoác dài màu camel trên phố" width="1100" height="2200" loading="lazy" decoding="async">
+      <p class="p-editorial__brand" aria-hidden="true">Atelier An</p>
+      <button type="button" class="p-editorial__play" data-dialog-open="video-dialog" aria-label="Xem phim giới thiệu">▶</button>
+    </section>
+
+    <dialog class="c-dialog" id="video-dialog" aria-labelledby="video-dialog-title">
+      <div class="c-dialog__inner">
+        <button type="button" class="c-dialog__close" data-dialog-close aria-label="Đóng">✕</button>
+        <h2 id="video-dialog-title">Phim bộ sưu tập</h2>
+        <p>Đây là vị trí đặt video giới thiệu bộ sưu tập. Khi tích hợp cho khách, video của thương hiệu sẽ được nhúng tại đây (tải lười, có ảnh poster, không tự phát tiếng).</p>
+      </div>
+    </dialog>
+
+    <section class="p-story" id="cau-chuyen" aria-labelledby="story-title">
+      <p class="c-eyebrow" id="story-title">Câu chuyện</p>
+      <p class="p-story__text">Một bộ sưu tập mới, một chương mới. Atelier An mở ra hành trình của những đường cắt thanh lịch và chất liệu bền lâu.</p>
+      <a class="c-text-link" href="ve-chung-toi.html">Khám phá</a>
+    </section>
+  </main>
+
+  <footer class="l-footer">
+    <div class="l-footer__inner">
+      <div class="l-footer__cols">
+        <nav class="l-footer__col" aria-label="Trợ giúp">
+          <h3>Trợ giúp</h3>
+          <ul>
+            <li><a href="ho-tro.html">Đổi trả</a></li>
+            <li><a href="gio-hang.html">Theo dõi đơn hàng</a></li>
+            <li><a href="ho-tro.html">Câu hỏi thường gặp</a></li>
+            <li><a href="lien-he.html">Email</a></li>
+            <li><a href="lien-he.html">Zalo</a></li>
+            <li><a href="lien-he.html">Messenger</a></li>
+          </ul>
+        </nav>
+        <nav class="l-footer__col" aria-label="Theo dõi chúng tôi">
+          <h3>Theo dõi</h3>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Youtube</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Pinterest</a></li>
+          </ul>
+        </nav>
+        <nav class="l-footer__col" aria-label="Về chúng tôi">
+          <h3>Về chúng tôi</h3>
+          <ul>
+            <li><a href="ve-chung-toi.html">Chúng tôi là ai?</a></li>
+            <li><a href="lien-he.html">Địa chỉ cửa hàng</a></li>
+            <li><a href="ve-chung-toi.html">Tuyển dụng</a></li>
+            <li><a href="ho-tro.html">Hướng dẫn bảo quản</a></li>
+            <li><a href="ve-chung-toi.html">Cam kết của chúng tôi</a></li>
+          </ul>
+        </nav>
+        <nav class="l-footer__col" aria-label="Pháp lý">
+          <h3>Pháp lý</h3>
+          <ul>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Thông tin pháp lý</a></li>
+            <li><a href="#">Điều khoản sử dụng</a></li>
+            <li><a href="#">Khả năng tiếp cận</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section class="p-newsletter" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title">Nhận thư mời</h2>
+        <p>Nhận thông tin sớm về các bộ sưu tập và ưu đãi riêng từ Atelier An.</p>
+        <form action="#" method="get">
+          <label class="u-visually-hidden" for="nl-email">Email</label>
+          <input id="nl-email" name="email" type="email" required autocomplete="email" placeholder="Email *">
+          <label class="u-visually-hidden" for="nl-phone">Điện thoại</label>
+          <input id="nl-phone" name="phone" type="tel" autocomplete="tel" placeholder="Điện thoại (VN +84)">
+          <button type="submit" class="c-button">Xác nhận</button>
+        </form>
+      </section>
+
+      <p class="l-footer__country">Việt Nam / Tiếng Việt</p>
+      <p class="l-footer__legal"><small>© Atelier An — mẫu giao diện trong kho, nội dung và hình ảnh là bản mẫu để thay bằng dữ liệu của khách.</small></p>
+    </div>
+  </footer>
+
+  <button type="button" class="c-to-top" data-to-top aria-label="Về đầu trang">↑</button>
+</body>
+</html>

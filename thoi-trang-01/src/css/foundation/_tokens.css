@@ -1,0 +1,21 @@
+@layer tokens {
+  :root {
+    --color-cream: #f5efe6;
+    --color-cream-dark: #ede3d3;
+    --color-bg: #fffdf9;
+    --color-ink: #141210;
+    --color-muted: #6f675c;
+    --color-line: #e3dacb;
+    --color-earth: #8c5a3b;
+    --color-red: #a61e2b;
+    --color-cobalt: #2743c7;
+    --color-forest: #1f4d2e;
+    --color-olive: #b7ac93;
+    --font-serif: "Playfair Display", "Times New Roman", serif;
+    --font-sans: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+    --header-height: 76px;
+    --z-header: 100;
+    --z-dialog: 300;
+    --space-1: .5rem; --space-2: 1rem; --space-3: 1.5rem; --space-4: 2.5rem; --space-5: 4.5rem;
+  }
+}
