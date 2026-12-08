@@ -18,3 +18,4 @@
 - **Validator HTML5:** (chưa đo — validator.w3.org không truy cập được từ VM ở kỳ trước)
 - **Ghi chú tích hợp admin:** dịch vụ → post type dịch vụ; thư viện nụ cười → gallery case; bác sĩ → post type bác sĩ; form đặt lịch → form plugin/CF7; form đặt lịch → form plugin/CF7 (mẫu này chủ đích không hiển thị giá — phân khúc cao cấp).
 - **Trạng thái:** sẵn sàng
+- **Font (cập nhật 08/12/2026):** Noto Serif Display (tiêu đề) + Noto Serif (thân bài) + Be Vietnam Pro (nhãn), tự host subset vietnamese — thay cho Playfair Display vì nét Playfair quá mảnh ở cỡ chữ thân bài, đọc mờ; Noto Serif dấu tiếng Việt chuẩn, nét chắc, vẫn giữ chất Didone editorial.
