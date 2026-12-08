@@ -41,19 +41,19 @@
      "label": "CSS gzip ≤ 40 KB",
      "pts": 8,
      "ok": true,
-     "detail": "5.3 KB gzip"
+     "detail": "5.4 KB gzip"
     },
     {
      "label": "JS gzip ≤ 15 KB",
      "pts": 8,
      "ok": true,
-     "detail": "3.3 KB gzip"
+     "detail": "4.6 KB gzip"
     },
     {
      "label": "Mỗi trang HTML gzip ≤ 50 KB",
      "pts": 4,
      "ok": true,
-     "detail": "trang nặng nhất 3.5 KB gzip"
+     "detail": "trang nặng nhất 3.6 KB gzip"
     },
     {
      "label": "Ảnh lớn nhất trang chủ ≤ 150 KB",
@@ -72,7 +72,7 @@
      "label": "Mọi <img> có alt",
      "pts": 5,
      "ok": true,
-     "detail": "50 ảnh"
+     "detail": "49 ảnh"
     },
     {
      "label": "Mọi <img> có width + height",

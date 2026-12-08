@@ -95,15 +95,16 @@
     <section class="c-section" id="form-dat-lich">
       <div class="c-narrow">
         <h2>Để lại thông tin</h2>
-        <p>Thông tin của bạn được lưu trữ an toàn và chỉ dùng cho việc liên hệ xếp lịch.</p>
+        <p>Đây là bản xem thử giao diện đặt lịch.</p>
       </div>
       <div class="p-booking-form u-mt">
-        <form class="c-form" action="#" method="get">
+        <p>Form demo: chỉ nhập dữ liệu giả. Không gửi hoặc lưu thông tin.</p>
+        <form class="c-form" method="dialog" autocomplete="off" data-demo-form="booking-dialog">
           <div class="c-form__row">
-            <div><label for="bk-name">Họ và tên *</label><input id="bk-name" name="name" type="text" required autocomplete="name"></div>
-            <div><label for="bk-phone">Số điện thoại *</label><input id="bk-phone" name="phone" type="tel" required autocomplete="tel"></div>
+            <div><label for="bk-name">Họ và tên *</label><input id="bk-name" name="name" type="text" required></div>
+            <div><label for="bk-phone">Số điện thoại *</label><input id="bk-phone" name="phone" type="tel" required></div>
           </div>
-          <div><label for="bk-email">Email *</label><input id="bk-email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="bk-email">Email *</label><input id="bk-email" name="email" type="email" required></div>
           <div class="c-form__row">
             <div>
               <label for="bk-place">Cơ sở *</label>
@@ -123,7 +124,7 @@
             </div>
           </div>
           <div><label for="bk-msg">Điều bạn quan tâm</label><textarea id="bk-msg" name="message" rows="4"></textarea></div>
-          <p class="u-center"><button type="button" class="c-btn" data-dialog-open="booking-dialog">Gửi yêu cầu</button></p>
+          <p class="u-center"><button type="submit" class="c-btn">Thử gửi (demo)</button></p>
         </form>
         <p class="p-note">Đây là form mẫu trong giao diện. Khi tích hợp cho khách, yêu cầu sẽ được gửi về hệ thống quản lý lịch hẹn / email của phòng khám.</p>
       </div>
@@ -132,7 +133,7 @@
       <div class="c-dialog__inner">
         <button type="button" class="c-dialog__close" data-dialog-close aria-label="Đóng">✕</button>
         <h2 id="booking-title">Cảm ơn bạn</h2>
-        <p>Yêu cầu của bạn đã được ghi nhận (bản mẫu). Điều phối viên sẽ gọi lại trong giờ làm việc để xác nhận lịch tư vấn.</p>
+        <p>Bạn đã thử form thành công. Không có thông tin nào được gửi hoặc lưu.</p>
       </div>
     </dialog>
   </main>

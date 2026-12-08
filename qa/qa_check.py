@@ -21,6 +21,7 @@ def check_template(slug: str) -> dict:
     if not dist.is_dir():
         result["error"] = "Chưa có thư mục dist/ — mẫu chưa build."
         result["total"] = 0
+        result["verdict"] = "Chưa build"
         return result
 
     pages = sorted(dist.glob("*.html"))
@@ -162,8 +163,10 @@ def main():
     else:
         slugs = args
     REPORTS.mkdir(parents=True, exist_ok=True)
+    failed = not slugs
     for slug in slugs:
         r = check_template(slug)
+        failed |= r["total"] < 90
         (REPORTS / f"{slug}.md").write_text(render_md(r), encoding="utf-8")
         (REPORTS / f"{slug}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{slug}: {r['total']}/100 — {r['verdict']}  (phiếu: qa/reports/{slug}.md)")
@@ -171,6 +174,8 @@ def main():
             for it in g["items"]:
                 if not it["ok"]:
                     print(f"   ❌ {it['label']} — {it['detail']}")
+    return int(failed)
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -11,3 +11,14 @@ document.querySelectorAll("[data-dialog-open]").forEach((btn) => {
   btn.addEventListener("click", () => dlg?.showModal());
   dlg?.querySelector("[data-dialog-close]")?.addEventListener("click", () => dlg.close());
 });
+
+// Native submit validation runs first. Demo inputs never leave this page.
+document.querySelectorAll("[data-demo-form]").forEach((form) => {
+  const dialog = document.getElementById(form.dataset.demoForm);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    form.reset();
+    dialog?.showModal();
+  });
+  dialog?.querySelector("[data-dialog-close]")?.addEventListener("click", () => dialog.close());
+});

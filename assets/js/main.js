@@ -41,12 +41,31 @@ function matches(t) {
   return hay.includes(state.query.toLocaleLowerCase("vi"));
 }
 
+const chooseUrl = (t) => {
+  const subject = encodeURIComponent(`Tư vấn website: ${t.slug}`);
+  const body = encodeURIComponent(`Chào Tùng, mình quan tâm mẫu ${t.name} (${t.slug}).\r\n\r\nNhu cầu của mình: `);
+  return `mailto:contact@nttung.dev?subject=${subject}&body=${body}`;
+};
+
+function cardImage(t) {
+  const small = t.cardSmall;
+  const large = t.cardLarge;
+  if (small && large) {
+    return `<img src="${large}" srcset="${small} 384w, ${large} 768w"
+      sizes="(max-width: 600px) calc(100vw - 32px), 380px"
+      alt="" width="768" height="480" loading="lazy" decoding="async">`;
+  }
+  return t.previewPc
+    ? `<img src="${t.previewPc}" alt="" width="1440" height="900" loading="lazy" decoding="async">`
+    : '<span class="c-card__thumb-empty">Chưa có ảnh preview</span>';
+}
+
 function renderCards() {
   if (!cardGrid) return;
   const list = templates.filter((t) => t.status === "ready" && matches(t));
   cardGrid.innerHTML = list.map((t) => `<li class="c-card">
     <a class="c-card__thumb" href="${t.previewUrl}" aria-label="Xem preview ${t.name}">
-      ${t.previewPc ? `<img src="${t.previewPc}" alt="" width="1440" height="900" loading="lazy" decoding="async">` : `<span class="c-card__thumb-empty">Chưa có ảnh preview</span>`}
+      ${cardImage(t)}
     </a>
     <div class="c-card__body">
       <h3>${t.name}</h3>
@@ -55,6 +74,7 @@ function renderCards() {
       <p class="c-card__actions">
         <a class="c-button c-button--primary" href="${t.previewUrl}">Xem preview</a>
         <button type="button" class="c-button" data-detail="${t.slug}">Chi tiết</button>
+        <a class="c-button" href="${chooseUrl(t)}">Chọn mẫu này</a>
       </p>
     </div>
   </li>`).join("");
@@ -74,6 +94,7 @@ function openDetail(slug) {
   dialog.querySelector("[data-dialog-sections]").textContent = (t.sections || []).join(", ") || "—";
   dialog.querySelector("[data-dialog-perf]").textContent = t.perf || "—";
   dialog.querySelector("[data-dialog-preview]").setAttribute("href", t.previewUrl);
+  dialog.querySelector("[data-dialog-choose]").setAttribute("href", chooseUrl(t));
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 

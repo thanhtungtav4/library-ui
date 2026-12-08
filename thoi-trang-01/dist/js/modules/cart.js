@@ -1,34 +1,60 @@
-// Trang giỏ hàng: tăng/giảm số lượng, xoá dòng, tính lại tổng (định dạng VND).
-const fmt = (n) => n.toLocaleString("vi-VN") + "₫";
+import { formatPrice, itemId, readCart, renderBag, saveCart } from "./cart-store.js";
+
 export function initCart(root) {
-  const FREE_SHIP = 2000000, SHIP = 30000;
-  const recalc = () => {
-    let subtotal = 0;
-    root.querySelectorAll("[data-cart-item]").forEach((item) => {
-      const price = Number(item.getAttribute("data-price"));
-      const qty = Number(item.querySelector("[data-cart-qty]").textContent);
-      const line = price * qty;
-      item.querySelector("[data-line-total]").textContent = fmt(line);
-      subtotal += line;
-    });
-    const ship = subtotal === 0 || subtotal >= FREE_SHIP ? 0 : SHIP;
-    const set = (sel, v) => { const el = root.querySelector(sel); if (el) el.textContent = v; };
-    set("[data-subtotal]", fmt(subtotal));
-    set("[data-ship]", ship === 0 ? "Miễn phí" : fmt(ship));
-    set("[data-grand-total]", fmt(subtotal + ship));
-    const note = root.querySelector("[data-ship-note]");
-    if (note) note.textContent = subtotal >= FREE_SHIP
-      ? "Đơn của bạn được miễn phí giao hàng."
-      : `Mua thêm ${fmt(FREE_SHIP - subtotal)} để được miễn phí giao hàng.`;
-    const empty = root.querySelector("[data-cart-empty]");
-    const wrap = root.querySelector("[data-cart-wrap]");
-    if (empty && wrap) { const has = root.querySelectorAll("[data-cart-item]").length > 0; empty.hidden = has; wrap.hidden = !has; }
+  const FREE_SHIP = 2_000_000;
+  const list = root.querySelector("[data-cart-list]");
+  const template = root.querySelector("[data-cart-template]");
+  const wrap = root.querySelector("[data-cart-wrap]");
+  const empty = root.querySelector("[data-cart-empty]");
+  if (!list || !template || !wrap || !empty) return;
+  let items = readCart();
+
+  const tally = () => {
+    const subtotal = items.reduce((total, item) => total + item.price * item.qty, 0);
+    const shipping = subtotal && subtotal < FREE_SHIP ? 30_000 : 0;
+    root.querySelector("[data-subtotal]").textContent = formatPrice(subtotal);
+    root.querySelector("[data-ship]").textContent = shipping ? formatPrice(shipping) : "Miễn phí";
+    root.querySelector("[data-grand-total]").textContent = formatPrice(subtotal + shipping);
+    root.querySelector("[data-ship-note]").textContent = shipping
+      ? `Mua thêm ${formatPrice(FREE_SHIP - subtotal)} để được miễn phí giao hàng.`
+      : "Đơn của bạn được miễn phí giao hàng.";
+    wrap.hidden = items.length === 0;
+    empty.hidden = items.length > 0;
+    renderBag(root, items);
   };
-  root.querySelectorAll("[data-cart-item]").forEach((item) => {
-    const out = item.querySelector("[data-cart-qty]");
-    item.querySelector("[data-cart-plus]")?.addEventListener("click", () => { out.textContent = Math.min(9, Number(out.textContent) + 1); recalc(); });
-    item.querySelector("[data-cart-minus]")?.addEventListener("click", () => { out.textContent = Math.max(1, Number(out.textContent) - 1); recalc(); });
-    item.querySelector("[data-cart-remove]")?.addEventListener("click", () => { item.remove(); recalc(); });
+
+  items.forEach((item) => {
+    const row = template.content.firstElementChild.cloneNode(true);
+    const image = row.querySelector("img");
+    image.src = item.image;
+    image.alt = item.name;
+    row.querySelector("[data-cart-name]").textContent = item.name;
+    row.querySelector("[data-cart-meta]").textContent = [
+      item.color, item.size && `Size: ${item.size}`, formatPrice(item.price),
+    ].filter(Boolean).join(" · ");
+    const output = row.querySelector("[data-cart-qty]");
+    const total = row.querySelector("[data-line-total]");
+    const updateRow = () => {
+      output.textContent = item.qty;
+      total.textContent = formatPrice(item.price * item.qty);
+    };
+    const change = (delta) => {
+      item.qty = Math.max(1, Math.min(9, item.qty + delta));
+      saveCart(items);
+      updateRow();
+      tally();
+    };
+    row.querySelector("[data-cart-plus]").addEventListener("click", () => change(1));
+    row.querySelector("[data-cart-minus]").addEventListener("click", () => change(-1));
+    row.querySelector("[data-cart-remove]").addEventListener("click", () => {
+      items = items.filter((entry) => itemId(entry) !== itemId(item));
+      saveCart(items);
+      row.remove();
+      tally();
+      (list.querySelector("[data-cart-remove]") || empty.querySelector("a"))?.focus();
+    });
+    updateRow();
+    list.append(row);
   });
-  recalc();
+  tally();
 }

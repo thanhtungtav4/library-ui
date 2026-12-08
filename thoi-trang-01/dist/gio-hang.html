@@ -114,17 +114,20 @@
       <p class="c-eyebrow">Đơn của bạn</p>
       <h1 id="cart-title">Giỏ hàng</h1>
     </section>
-    <div class="p-cart-empty" data-cart-empty hidden>
+    <p class="p-breadcrumb">Giỏ hàng demo. Không đặt hàng thật và không thu tiền.</p>
+    <div class="p-cart-empty" data-cart-empty>
       <p>Giỏ hàng đang trống.</p>
       <p><a class="c-button" href="shop.html">Tiếp tục mua sắm</a></p>
     </div>
-    <div class="p-cart" data-cart-wrap>
+    <div class="p-cart" data-cart-wrap hidden>
       <div>
-        <article class="p-cart-item" data-cart-item data-price="1290000">
-          <img src="assets/images/hero-main.jpg" alt="Áo len cổ tròn đỏ" width="1100" height="1650" loading="lazy" decoding="async">
+        <div data-cart-list></div>
+        <template data-cart-template>
+        <article class="p-cart-item" data-cart-item>
+          <img alt="" width="1100" height="1650" loading="lazy" decoding="async">
           <div>
-            <h2>Áo len cổ tròn đỏ</h2>
-            <p class="p-cart-item__meta">Màu: Đỏ · Size: M · 1.290.000₫</p>
+            <h2 data-cart-name></h2>
+            <p class="p-cart-item__meta" data-cart-meta></p>
             <div class="p-qty">
               <button type="button" data-cart-minus aria-label="Giảm số lượng">−</button>
               <output data-cart-qty aria-live="polite">1</output>
@@ -132,34 +135,21 @@
             </div>
             <button type="button" class="p-cart-item__remove" data-cart-remove>Xoá</button>
           </div>
-          <p class="p-cart-item__line-total" data-line-total>1.290.000₫</p>
+          <p class="p-cart-item__line-total" data-line-total></p>
         </article>
-        <article class="p-cart-item" data-cart-item data-price="2790000">
-          <img src="assets/images/leather-bag.jpg" alt="Túi da nâu quai trên" width="1100" height="2200" loading="lazy" decoding="async">
-          <div>
-            <h2>Túi da nâu quai trên</h2>
-            <p class="p-cart-item__meta">Màu: Nâu · 2.790.000₫</p>
-            <div class="p-qty">
-              <button type="button" data-cart-minus aria-label="Giảm số lượng">−</button>
-              <output data-cart-qty aria-live="polite">1</output>
-              <button type="button" data-cart-plus aria-label="Tăng số lượng">+</button>
-            </div>
-            <button type="button" class="p-cart-item__remove" data-cart-remove>Xoá</button>
-          </div>
-          <p class="p-cart-item__line-total" data-line-total>2.790.000₫</p>
-        </article>
+        </template>
         <p class="p-cart__note"><a href="shop.html">← Tiếp tục mua sắm</a></p>
       </div>
       <aside class="p-cart-summary" aria-labelledby="summary-title">
         <h2 id="summary-title">Tóm tắt đơn</h2>
         <dl>
-          <div><dt>Tạm tính</dt><dd data-subtotal>4.080.000₫</dd></div>
+          <div><dt>Tạm tính</dt><dd data-subtotal>0₫</dd></div>
           <div><dt>Giao hàng</dt><dd data-ship>Miễn phí</dd></div>
-          <div class="p-cart-summary__total"><dt>Tổng cộng</dt><dd data-grand-total>4.080.000₫</dd></div>
+          <div class="p-cart-summary__total"><dt>Tổng cộng</dt><dd data-grand-total>0₫</dd></div>
         </dl>
         <p class="p-cart__note" data-ship-note>Đơn của bạn được miễn phí giao hàng.</p>
-        <button type="button" class="c-button" data-dialog-open="checkout-dialog">Thanh toán</button>
-        <p class="p-cart__note">Thanh toán COD hoặc chuyển khoản. Đổi trả 30 ngày.</p>
+        <button type="button" class="c-button" data-dialog-open="checkout-dialog">Thử thanh toán</button>
+        <p class="p-cart__note">Không thực hiện thanh toán trong bản demo.</p>
       </aside>
     </div>
     <dialog class="c-dialog" id="checkout-dialog" aria-labelledby="checkout-title">

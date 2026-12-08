@@ -9,13 +9,13 @@
 - ✅ (5đ) Có lang + viewport mọi trang
 
 ## Ngân sách hiệu năng — 30/30
-- ✅ (8đ) CSS gzip ≤ 40 KB — 5.3 KB gzip
-- ✅ (8đ) JS gzip ≤ 15 KB — 3.3 KB gzip
-- ✅ (4đ) Mỗi trang HTML gzip ≤ 50 KB — trang nặng nhất 3.5 KB gzip
+- ✅ (8đ) CSS gzip ≤ 40 KB — 5.4 KB gzip
+- ✅ (8đ) JS gzip ≤ 15 KB — 4.6 KB gzip
+- ✅ (4đ) Mỗi trang HTML gzip ≤ 50 KB — trang nặng nhất 3.6 KB gzip
 - ✅ (10đ) Ảnh lớn nhất trang chủ ≤ 150 KB — editorial-coat.jpg 143 KB
 
 ## Ảnh & media — 15/15
-- ✅ (5đ) Mọi <img> có alt — 50 ảnh
+- ✅ (5đ) Mọi <img> có alt — 49 ảnh
 - ✅ (5đ) Mọi <img> có width + height
 - ✅ (5đ) Ảnh dưới màn hình đầu có loading=lazy
 
