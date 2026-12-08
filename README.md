@@ -7,15 +7,15 @@ trang tổng (gallery) để khách xem và chọn mẫu. Mỗi mẫu dựng the
 
 Repo GitHub: https://github.com/thanhtungtav4/library-ui
 
-Lưu ý: bản đẩy lên GitHub qua Muse chỉ gồm file văn bản (HTML/CSS/JS/tài liệu).
-Ảnh (.jpg/.png) và font (.woff2) là file nhị phân, không đi qua kênh này — chúng vẫn
-nằm ở bản local; khi cần bản đầy đủ trên GitHub, bổ sung các file nhị phân bằng git
-thường (clone repo về máy rồi copy thư mục `src/assets/` và `dist/assets/` vào, commit, push).
+Publish giữ cả `dist/` và tài nguyên ảnh/font. Ảnh thẻ gallery dùng
+`card-384.webp` và `card-768.webp`; hai bản cùng tỉ lệ 16:10. Giữ ảnh preview
+gốc để duyệt thiết kế. Nút “Chọn mẫu này” mở bản nháp email với tên và mã mẫu.
+Giỏ thời trang và form trong mẫu chỉ để trải nghiệm, không gửi đơn/lịch hẹn thật.
 
 ## Chạy xem gallery
 
 ```bash
-cd template-library
+cd library-ui
 python3 -m http.server 8000
 # mở http://localhost:8000
 ```
@@ -38,16 +38,20 @@ library-ui/
   <slug-cua-mau>/             # mỗi website tiếp theo một thư mục như vậy
 ```
 
+## QA chạy cục bộ
+
+Không dùng GitHub Actions cho QA. Chạy build, checker và smoke test trên máy đang làm việc theo [QA checklist](qa/QA-CHECKLIST.md), rồi ghi kết quả vào PR.
+
 ## Thêm một website mới
 
 1. Copy `_mau/` thành `<slug>/` ở gốc (slug dạng `nganh-so`, ví dụ `nha-khoa-01`).
 2. Dựng mẫu theo skill `clone-website-vanilla`: recon site mẫu → spec từng section → dựng → đo QA.
-3. Chụp preview 1440 + 375, để vào thư mục mẫu (`preview-pc.png`, `preview-sp.png`).
+3. Chụp preview desktop và mobile. Cắt ảnh thẻ 16:10 và xuất WebP 384/768 px; khai báo `cardSmall` và `cardLarge` trong registry.
 4. Điền `<slug>/TEMPLATE.md`.
 5. Thêm 1 mục vào mảng `window.TEMPLATES` trong `assets/js/templates.js` (có mục ví dụ đã comment sẵn).
 6. Mở lại gallery, kiểm tra card hiện đúng, nút Preview mở được `dist/` của mẫu.
 7. **QA/QC bắt buộc:** chạy `python3 qa/qa_check.py <slug>` — mẫu chỉ được ghi "sẵn sàng"
-   khi đạt ≥ 90 điểm (hoặc 75–89 kèm lưu ý ghi rõ trong TEMPLATE.md), cộng lớp kiểm thủ công
+   khi đạt ≥ 90 điểm, cộng lớp kiểm thủ công
    trong `qa/QA-CHECKLIST.md` (xem preview bằng mắt, bấm thử tương tác bằng trình duyệt thật).
 
 ## Ngành trong kho

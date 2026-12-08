@@ -84,6 +84,7 @@
 
   /* Giỏ hàng */
   .p-cart { max-width: 1300px; margin-inline: auto; padding: 0 clamp(1rem, 3vw, 2.5rem) var(--space-5); display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+  .p-cart[hidden] { display: none; }
   .p-cart-item { display: grid; grid-template-columns: 110px 1fr auto; gap: 1.2rem; padding: 1.2rem 0; border-bottom: 1px solid var(--color-line); align-items: center; }
   .p-cart-item img { width: 110px; aspect-ratio: 3/4; object-fit: cover; }
   .p-cart-item h2 { font-family: var(--font-sans); font-size: 1rem; font-weight: 500; }
