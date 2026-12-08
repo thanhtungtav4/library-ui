@@ -41,7 +41,7 @@
      "label": "CSS gzip ≤ 40 KB",
      "pts": 8,
      "ok": true,
-     "detail": "5.4 KB gzip"
+     "detail": "5.5 KB gzip"
     },
     {
      "label": "JS gzip ≤ 15 KB",

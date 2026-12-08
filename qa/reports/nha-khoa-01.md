@@ -9,7 +9,7 @@
 - ✅ (5đ) Có lang + viewport mọi trang
 
 ## Ngân sách hiệu năng — 30/30
-- ✅ (8đ) CSS gzip ≤ 40 KB — 5.4 KB gzip
+- ✅ (8đ) CSS gzip ≤ 40 KB — 5.5 KB gzip
 - ✅ (8đ) JS gzip ≤ 15 KB — 1.1 KB gzip
 - ✅ (4đ) Mỗi trang HTML gzip ≤ 50 KB — trang nặng nhất 3.8 KB gzip
 - ✅ (10đ) Ảnh lớn nhất trang chủ ≤ 150 KB — sketchbook.jpg 147 KB
