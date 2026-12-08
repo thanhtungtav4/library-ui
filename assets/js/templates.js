@@ -8,6 +8,19 @@ window.TEMPLATE_CATEGORIES = [
   { id: "dich-vu",     name: "Dịch vụ địa phương",              desc: "Bảng hiệu, camera, sửa chữa — cần khách gọi và nhắn nhanh." },
   { id: "thuc-pham",   name: "Thực phẩm / Đặc sản / Quà tặng",  desc: "Shop đặc sản, set quà, câu chuyện thương hiệu." },
   { id: "doanh-nghiep", name: "Doanh nghiệp / Landing page",    desc: "Trang giới thiệu công ty và landing page chạy quảng cáo." }
+  {
+    id: "nha-khoa-02",
+    name: "An Tâm — Chuỗi nha khoa thực dụng",
+    category: "nha-khoa",
+    desc: "Mẫu chuỗi phòng khám theo phong cách Parkway: header 2 hàng có tìm kiếm, hero slider, bảng giá 5 nhóm có lọc, thẻ ưu đãi giảm %, form gọi lại 15 phút, nút nổi gọi/Zalo/Messenger.",
+    tags: ["Bảng giá", "Ưu đãi", "Chuỗi phòng khám", "Đặt lịch gọi lại"],
+    audience: "Phòng khám và chuỗi nha khoa phổ thông cần giá minh bạch, ưu đãi và chuyển đổi đặt lịch cao.",
+    pages: "8 trang: trang chủ, ưu đãi, bảng giá, chi tiết dịch vụ, bác sĩ, đặt lịch, giới thiệu, hỗ trợ",
+    preview: "nha-khoa-02/preview-pc.png",
+    previewUrl: "nha-khoa-02/dist/index.html",
+    perf: "QA 100/100 · CSS ~6,1 KB gzip · ảnh hero 149 KB",
+    status: "ready",
+  },
 ];
 
 window.TEMPLATES = [

@@ -1,0 +1,170 @@
+/* ---------- Buttons ---------- */
+.c-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  border: 0; border-radius: 999px; cursor: pointer;
+  font-family: inherit; font-weight: 600; font-size: 0.95rem;
+  padding: 0.7rem 1.5rem; text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+.c-btn svg { width: 18px; height: 18px; flex: none; }
+.c-btn--navy { background: var(--navy); color: var(--white); }
+.c-btn--navy:hover { background: var(--navy-deep); }
+.c-btn--hotline { background: var(--sky); color: var(--navy); }
+.c-btn--hotline:hover { background: #d9e6ff; }
+.c-btn--cta {
+  background: linear-gradient(90deg, var(--cta-1), var(--cta-2));
+  color: var(--white); box-shadow: 0 8px 20px rgb(240 68 56 / 30%);
+  text-transform: uppercase; letter-spacing: 0.03em;
+}
+.c-btn--cta:hover { transform: translateY(-1px); }
+.c-btn--ghost { background: var(--white); color: var(--navy); border: 1.5px solid var(--line); }
+.c-btn--ghost:hover { border-color: var(--navy); }
+
+/* ---------- Section shell ---------- */
+.c-section { padding: 3.5rem 1.25rem; }
+.c-section--white { background: var(--white); }
+.c-wrap { max-width: var(--wide); margin-inline: auto; }
+.c-section__head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
+.c-section__head h2 { margin-bottom: 0.3rem; }
+.c-section__sub { color: var(--ink-soft); max-width: 640px; }
+.c-more { font-weight: 600; white-space: nowrap; }
+
+/* ---------- Cards ---------- */
+.c-card {
+  background: var(--white); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden;
+  display: flex; flex-direction: column;
+}
+.c-card__media { aspect-ratio: 4 / 3; overflow: hidden; position: relative; }
+.c-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.c-card__body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+.c-card__cat { font-size: 0.8rem; font-weight: 600; color: var(--blue); text-decoration: none; }
+.c-card__title { font-size: 1.02rem; }
+.c-card__title a { color: inherit; text-decoration: none; }
+.c-card__title a:hover { color: var(--blue); }
+.c-badge-sale {
+  position: absolute; top: 0.7rem; left: 0.7rem; z-index: 2;
+  background: var(--sale-pill); color: var(--white);
+  font-size: 0.78rem; font-weight: 600;
+  padding: 0.22rem 0.6rem; border-radius: 8px;
+}
+.c-price-old { color: var(--ink-soft); text-decoration: line-through; font-size: 0.9rem; }
+.c-price-new { color: var(--sale); font-weight: 600; font-size: 1.18rem; }
+.c-price-row { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; margin-top: auto; }
+
+/* ---------- Carousel ---------- */
+.c-carousel { position: relative; }
+.c-carousel__track {
+  display: grid; grid-auto-flow: column; gap: 1.1rem;
+  overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem;
+  scrollbar-width: thin;
+}
+.c-carousel__track > * { scroll-snap-align: start; }
+.c-carousel__nav { display: flex; gap: 0.5rem; }
+.c-carousel__btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1.5px solid var(--line); background: var(--white); color: var(--navy);
+  cursor: pointer; font-size: 1.05rem; line-height: 1;
+}
+.c-carousel__btn:hover { border-color: var(--navy); }
+
+/* ---------- Callback form card ---------- */
+.c-callback {
+  background: var(--white); border-radius: 20px; box-shadow: var(--shadow-lg);
+  padding: 2rem; text-align: center; max-width: 760px; margin-inline: auto;
+}
+.c-callback h2 { margin-bottom: 0.4rem; }
+.c-callback p { color: var(--ink-soft); margin-bottom: 1.25rem; }
+.c-callback__form { display: flex; gap: 0.7rem; justify-content: center; flex-wrap: wrap; }
+.c-input {
+  border: 1.5px solid var(--line); border-radius: 999px;
+  padding: 0.7rem 1.15rem; font: inherit; font-size: 0.95rem;
+  background: var(--white); min-width: 0;
+}
+.c-input:focus { outline: none; border-color: var(--blue); }
+.c-callback__form .c-input { flex: 1 1 200px; }
+
+/* ---------- Forms (booking) ---------- */
+.c-form { display: grid; gap: 1rem; }
+.c-field label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 0.35rem; font-size: 0.93rem; }
+.c-field .c-input, .c-field select.c-input, .c-field textarea.c-input {
+  width: 100%; border-radius: 12px;
+}
+.c-field textarea.c-input { border-radius: 12px; resize: vertical; }
+.c-form__note { font-size: 0.85rem; color: var(--ink-soft); text-align: center; }
+
+/* ---------- Dialog ---------- */
+.c-dialog {
+  border: 0; border-radius: 20px; padding: 2rem;
+  max-width: min(92vw, 440px); width: 100%;
+  box-shadow: var(--shadow-lg); text-align: center;
+}
+.c-dialog::backdrop { background: rgb(20 26 60 / 55%); }
+.c-dialog h2 { margin-bottom: 0.5rem; }
+.c-dialog p { color: var(--ink-soft); margin-bottom: 1.25rem; }
+.c-dialog__close {
+  position: absolute; top: 0.6rem; right: 0.9rem;
+  border: 0; background: none; font-size: 1.4rem; color: var(--ink-soft); cursor: pointer;
+}
+
+/* ---------- Floating contact stack ---------- */
+.c-float {
+  position: fixed; right: 1rem; bottom: 1.2rem; z-index: 80;
+  display: grid; gap: 0.6rem;
+}
+.c-float a {
+  width: 52px; height: 52px; border-radius: 50%;
+  display: grid; place-items: center;
+  color: var(--white); font-weight: 600; font-size: 0.68rem;
+  text-decoration: none; box-shadow: var(--shadow-lg);
+}
+.c-float a svg { width: 24px; height: 24px; }
+.c-float__call { background: var(--sale); }
+.c-float__zalo { background: #0068ff; }
+.c-float__msg { background: #0084ff; }
+
+/* ---------- Price tables ---------- */
+.c-ptable { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; margin-bottom: 1rem; }
+.c-ptable table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.c-ptable caption {
+  background: var(--navy); color: var(--white); text-align: left;
+  font-weight: 600; font-size: 1.02rem; padding: 0.8rem 1.1rem;
+}
+.c-ptable td { padding: 0.7rem 1.1rem; border-top: 1px solid var(--line); vertical-align: middle; }
+.c-ptable tr td:last-child { text-align: right; white-space: nowrap; }
+.c-ptable .c-price-old { font-size: 0.85rem; }
+.c-ptable .c-price-new { font-size: 1rem; }
+.c-off {
+  display: inline-block; background: var(--sale-pill); color: var(--white);
+  font-size: 0.72rem; font-weight: 600; border-radius: 6px;
+  padding: 0.1rem 0.45rem; margin-left: 0.45rem; vertical-align: 2px;
+}
+
+/* ---------- Accordion ---------- */
+.c-faq { border-top: 1px solid var(--line); }
+.c-faq details { border-bottom: 1px solid var(--line); background: var(--white); }
+.c-faq summary {
+  cursor: pointer; font-weight: 600; color: var(--navy);
+  padding: 1rem 1.1rem; list-style: none;
+  display: flex; justify-content: space-between; gap: 1rem;
+}
+.c-faq summary::-webkit-details-marker { display: none; }
+.c-faq summary::after { content: "+"; color: var(--blue); font-size: 1.2rem; line-height: 1; }
+.c-faq details[open ] summary::after { content: "–"; }
+.c-faq details p { padding: 0 1.1rem 1.1rem; color: var(--ink-soft); }
+
+/* ---------- Promo modal ---------- */
+.c-promo {
+  border: 0; border-radius: 22px; padding: 0; overflow: hidden;
+  max-width: min(94vw, 520px); width: 100%; box-shadow: var(--shadow-lg);
+}
+.c-promo::backdrop { background: rgb(20 26 60 / 60%); }
+.c-promo__band {
+  background: linear-gradient(120deg, var(--navy), var(--blue));
+  color: var(--white); padding: 1.6rem 1.8rem 1.2rem; text-align: center;
+}
+.c-promo__band h2 { color: var(--white); }
+.c-promo__band p { color: #c9d8ff; font-size: 0.92rem; }
+.c-promo__body { padding: 1.4rem 1.8rem 1.8rem; background: var(--white); }
+.c-promo__body ul { list-style: none; display: grid; gap: 0.4rem; margin-bottom: 1.2rem; font-size: 0.94rem; }
+.c-promo__body li::before { content: "✓ "; color: var(--green); font-weight: 600; }

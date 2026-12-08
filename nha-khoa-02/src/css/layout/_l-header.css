@@ -1,0 +1,100 @@
+.l-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--white);
+  box-shadow: 0 2px 14px rgb(43 53 122 / 8%);
+}
+
+.l-header__top {
+  max-width: var(--wide);
+  margin-inline: auto;
+  padding: 0.8rem 1.25rem 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.l-logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; flex: none; }
+.l-logo__mark {
+  width: 42px; height: 42px; border-radius: 12px; flex: none;
+  background: var(--navy); color: var(--white);
+  display: grid; place-items: center;
+  font-weight: 600; font-size: 1.3rem;
+}
+.l-logo__mark svg { width: 24px; height: 24px; }
+.l-logo__name { color: var(--navy); font-weight: 600; font-size: 1.12rem; line-height: 1.15; letter-spacing: 0.01em; }
+.l-logo__tag { display: block; color: var(--ink-soft); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+
+.l-header__search { flex: 1; max-width: 480px; margin-inline: auto; }
+.l-search {
+  display: flex; align-items: center; gap: 0.5rem;
+  border: 1.5px solid var(--line); border-radius: 999px;
+  padding: 0.45rem 1rem; background: var(--white);
+}
+.l-search input { border: 0; flex: 1; font: inherit; font-size: 0.9rem; background: none; min-width: 0; }
+.l-search input:focus { outline: none; }
+.l-search svg { width: 18px; height: 18px; color: var(--ink-soft); flex: none; }
+
+.l-header__actions { display: flex; gap: 0.6rem; flex: none; margin-left: auto; }
+
+.l-header__nav {
+  max-width: var(--wide);
+  margin-inline: auto;
+  padding: 0 1.25rem;
+}
+.l-nav { display: flex; justify-content: center; gap: 0.25rem; list-style: none; }
+.l-nav > li { position: relative; }
+.l-nav a, .l-nav__btn {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  padding: 0.65rem 0.85rem;
+  color: var(--navy); font-weight: 600; font-size: 0.94rem;
+  text-decoration: none; background: none; border: 0; cursor: pointer; font-family: inherit;
+}
+.l-nav a:hover, .l-nav__btn:hover { color: var(--blue); }
+.l-nav a[aria-current="page"] { color: var(--blue); box-shadow: inset 0 -3px 0 var(--blue); }
+.l-nav__btn svg { width: 14px; height: 14px; }
+
+.l-dropdown {
+  position: absolute; top: 100%; left: 50%; transform: translate(-50%, 6px);
+  min-width: 250px; background: var(--white); border-radius: 14px;
+  box-shadow: var(--shadow-lg); padding: 0.5rem;
+  opacity: 0; visibility: hidden; transition: opacity 0.18s, transform 0.18s, visibility 0.18s;
+  list-style: none; z-index: 70;
+}
+.l-nav > li:hover .l-dropdown, .l-nav > li:focus-within .l-dropdown { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.l-dropdown a { display: block; padding: 0.55rem 0.8rem; border-radius: 9px; font-weight: 500; }
+.l-dropdown a:hover { background: var(--sky); }
+
+.l-burger { display: none; }
+
+@media (max-width: 960px) {
+  .l-header__search, .l-nav { display: none; }
+  .l-header__top { padding-bottom: 0.8rem; }
+  .l-burger {
+    display: inline-grid; place-items: center;
+    width: 42px; height: 42px; border-radius: 12px;
+    border: 1.5px solid var(--line); background: var(--white); color: var(--navy); cursor: pointer; flex: none;
+  }
+  .l-burger svg { width: 22px; height: 22px; }
+  .l-header__actions .c-btn--hotline span { display: none; }
+  .l-header__actions .c-btn--hotline { padding-inline: 0.8rem; }
+}
+
+.l-mmenu {
+  border: 0; padding: 0; width: min(92vw, 380px); max-height: 100dvh; height: 100dvh;
+  margin: 0 0 0 auto; background: var(--white);
+}
+.l-mmenu::backdrop { background: rgb(20 26 60 / 55%); }
+.l-mmenu__head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 1.25rem; border-bottom: 1px solid var(--line);
+}
+.l-mmenu__close { border: 0; background: none; font-size: 1.5rem; color: var(--navy); cursor: pointer; line-height: 1; }
+.l-mmenu nav { padding: 0.75rem 1.25rem 1.5rem; }
+.l-mmenu ul { list-style: none; }
+.l-mmenu li a {
+  display: block; padding: 0.65rem 0; color: var(--navy);
+  font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line);
+}
+.l-mmenu__cta { margin-top: 1.25rem; display: grid; gap: 0.6rem; }
