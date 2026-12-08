@@ -12,6 +12,21 @@ window.TEMPLATE_CATEGORIES = [
 
 window.TEMPLATES = [
   {
+    slug: "noi-that-01",
+    name: "Nếp Mộc — Xưởng nội thất đặt riêng",
+    category: "dich-vu",
+    tone: "Giấy ngà · xanh ô liu · gỗ ấm",
+    hasShop: false,
+    pages: ["Trang chủ", "Công trình", "Chi tiết Nhà Có Nắng", "Hẹn tư vấn"],
+    sections: ["ảnh công trình toàn khung", "tuyển tập + lọc công trình", "hồ sơ vật liệu", "quy trình đóng lắp", "form demo"],
+    previewPc: "noi-that-01/preview-pc.webp",
+    cardSmall: "noi-that-01/card-384.webp",
+    cardLarge: "noi-that-01/card-768.webp",
+    previewUrl: "noi-that-01/dist/index.html",
+    perf: "Ảnh WebP · HTML/CSS/JS thuần · QA cục bộ",
+    status: "ready"
+  },
+  {
     slug: "thoi-trang-01",
     name: "Thời trang 01 — Parisian Boutique",
     category: "shop",
