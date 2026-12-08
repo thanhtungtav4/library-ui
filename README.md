@@ -38,6 +38,10 @@ library-ui/
   <slug-cua-mau>/             # mỗi website tiếp theo một thư mục như vậy
 ```
 
+## QA chạy cục bộ
+
+Không dùng GitHub Actions cho QA. Chạy build, checker và smoke test trên máy đang làm việc theo [QA checklist](qa/QA-CHECKLIST.md), rồi ghi kết quả vào PR.
+
 ## Thêm một website mới
 
 1. Copy `_mau/` thành `<slug>/` ở gốc (slug dạng `nganh-so`, ví dụ `nha-khoa-01`).

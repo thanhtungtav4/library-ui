@@ -17,7 +17,7 @@ Hai lớp kiểm tra:
 | SEO cơ bản | 10 | Mỗi trang có `<title>` riêng (5) · Có meta description (5) |
 | JS | 10 | `node --check` qua mọi file JS (10) |
 
-**Xếp loại:** ≥ 90 = Đạt · 75–89 = Đạt có lưu ý (chưa qua cổng CI) · < 75 = Chưa đạt, sửa rồi chấm lại.
+**Xếp loại:** ≥ 90 = Đạt · 75–89 = Đạt có lưu ý (chưa qua ngưỡng QA) · < 75 = Chưa đạt, sửa rồi chấm lại.
 
 Ngân sách hiệu năng lấy từ skill `clone-website-vanilla` (LCP ≤ 2.0s, CLS ≤ 0.05, INP ≤ 100ms là mục tiêu môi trường thật; bản chấm tự động dùng ngân sách file làm đại diện đo được trong VM).
 
@@ -41,7 +41,8 @@ python3 qa/qa_check.py --all                # chấm mọi mẫu trong kho
 Phiếu điểm ghi vào `qa/reports/<slug>.md` (bản mới nhất) và in tóm tắt ra màn hình.
 Kết quả QA phải được chép tóm tắt vào `TEMPLATE.md` của mẫu (điểm + xếp loại + lưu ý).
 
-Cổng CI yêu cầu điểm ≥ 90. Chạy smoke test Chromium để kiểm luồng gallery,
+Chạy QA cục bộ, không tạo hoặc chạy GitHub Actions. Điểm ≥ 90 mới qua ngưỡng.
+Chạy smoke test Chromium trên máy làm việc để kiểm luồng gallery,
 thêm/sửa/xoá giỏ, và form demo không gửi dữ liệu:
 
 ```bash
