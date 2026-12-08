@@ -8,19 +8,6 @@ window.TEMPLATE_CATEGORIES = [
   { id: "dich-vu",     name: "Dịch vụ địa phương",              desc: "Bảng hiệu, camera, sửa chữa — cần khách gọi và nhắn nhanh." },
   { id: "thuc-pham",   name: "Thực phẩm / Đặc sản / Quà tặng",  desc: "Shop đặc sản, set quà, câu chuyện thương hiệu." },
   { id: "doanh-nghiep", name: "Doanh nghiệp / Landing page",    desc: "Trang giới thiệu công ty và landing page chạy quảng cáo." }
-  {
-    id: "nha-khoa-02",
-    name: "An Tâm — Chuỗi nha khoa thực dụng",
-    category: "nha-khoa",
-    desc: "Mẫu chuỗi phòng khám theo phong cách Parkway: header 2 hàng có tìm kiếm, hero slider, bảng giá 5 nhóm có lọc, thẻ ưu đãi giảm %, form gọi lại 15 phút, nút nổi gọi/Zalo/Messenger.",
-    tags: ["Bảng giá", "Ưu đãi", "Chuỗi phòng khám", "Đặt lịch gọi lại"],
-    audience: "Phòng khám và chuỗi nha khoa phổ thông cần giá minh bạch, ưu đãi và chuyển đổi đặt lịch cao.",
-    pages: "8 trang: trang chủ, ưu đãi, bảng giá, chi tiết dịch vụ, bác sĩ, đặt lịch, giới thiệu, hỗ trợ",
-    preview: "nha-khoa-02/preview-pc.png",
-    previewUrl: "nha-khoa-02/dist/index.html",
-    perf: "QA 100/100 · CSS ~6,1 KB gzip · ảnh hero 149 KB",
-    status: "ready",
-  },
 ];
 
 window.TEMPLATES = [
@@ -52,6 +39,21 @@ window.TEMPLATES = [
     cardLarge: "nha-khoa-01/card-768.webp",
     previewUrl: "nha-khoa-01/dist/index.html",
     perf: "QA 100/100 · CSS ~5 KB gzip · ảnh hero 135 KB",
+    status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
+  },
+  {
+    slug: "nha-khoa-02",
+    name: "Nha khoa 02 — Chuỗi phòng khám thực dụng",
+    category: "nha-khoa",
+    tone: "Navy · xanh dương · giá đỏ sale",
+    hasShop: false,
+    pages: ["Trang chủ", "Ưu đãi", "Bảng giá", "Chi tiết dịch vụ", "Bác sĩ", "Đặt lịch", "Về chúng tôi", "Hỗ trợ / FAQ"],
+    sections: ["header 2 hàng + tìm kiếm", "hero slider 3 slide", "dải icon nhanh 8 mục", "lưới 10 dịch vụ", "carousel giá + pill giảm %", "carousel bác sĩ / khách hàng / case", "bảng giá 5 nhóm có lọc", "form gọi lại 15 phút", "nút nổi gọi/Zalo/Messenger", "modal ưu đãi"],
+    previewPc: "nha-khoa-02/preview-pc.png",
+    cardSmall: "nha-khoa-02/card-384.webp",
+    cardLarge: "nha-khoa-02/card-768.webp",
+    previewUrl: "nha-khoa-02/dist/index.html",
+    perf: "QA 100/100 · CSS ~6,1 KB gzip · ảnh hero 149 KB",
     status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
   },
   // Ví dụ một mục hoàn chỉnh (xoá comment để dùng khi có mẫu thật):
