@@ -15,7 +15,7 @@
 - ✅ (10đ) Ảnh lớn nhất trang chủ ≤ 150 KB — event.jpg 148 KB
 
 ## Ảnh & media — 15/15
-- ✅ (5đ) Mọi <img> có alt — 48 ảnh
+- ✅ (5đ) Mọi <img> có alt — 49 ảnh
 - ✅ (5đ) Mọi <img> có width + height
 - ✅ (5đ) Ảnh dưới màn hình đầu có loading=lazy
 

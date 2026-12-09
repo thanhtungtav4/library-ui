@@ -16,7 +16,8 @@
 .l-logo__name { color: var(--blue); font-weight: 600; font-size: 1.15rem; line-height: 1.15; }
 .l-logo__tag { display: block; color: var(--ink-soft); font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; }
 
-.l-nav { display: flex; align-items: stretch; list-style: none; margin-inline: auto; }
+.l-header__in > nav { display: flex; }
+.l-nav { display: flex; align-items: stretch; list-style: none; margin-inline: auto; height: 100%; }
 .l-nav > li { position: relative; display: flex; }
 .l-nav a, .l-nav__btn {
   display: inline-flex; align-items: center; gap: 0.3rem;
