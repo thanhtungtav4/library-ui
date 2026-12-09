@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360">
+<defs><linearGradient id="shell"><stop stop-color="#191c18"/><stop offset=".48" stop-color="#52564b"/><stop offset=".68" stop-color="#36392e"/><stop offset="1" stop-color="#161915"/></linearGradient><linearGradient id="face" x2=".9" y2="1"><stop stop-color="#fff4da"/><stop offset="1" stop-color="#b9aa8c"/></linearGradient><radialGradient id="shadow"><stop stop-color="#141811" stop-opacity=".48"/><stop offset="1" stop-color="#141811" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="211" cy="318" rx="140" ry="22" fill="url(#shadow)"/>
+<path d="M153 64h86l31 39 27 16q16 10 16 33v143q0 19-19 19H126q-19 0-19-19V153q0-25 17-39l29-29Z" fill="url(#shell)" stroke="#626657" stroke-width="2"/>
+<rect x="148" y="49" width="96" height="35" rx="7" fill="#232620"/>
+<path d="M157 55v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22" stroke="#6a6d61" opacity=".62"/>
+<path d="M141 139h136v148H141z" fill="url(#face)"/><path d="M141 228 277 207v80H141Z" fill="#4d623a"/>
+<path d="m150 152 13 0 -8 16 h-12z" fill="#4d623a"/><text x="171" y="166" font-family="sans-serif" font-size="16" font-weight="900" fill="#1d211b">GARAGE 26</text>
+<text x="152" y="202" font-family="sans-serif" font-size="17" font-weight="750" fill="#1d211b">STREET 4T</text>
+<text x="152" y="258" font-family="sans-serif" font-size="29" font-weight="900" fill="#fff7e8">10W-40</text>
+<text x="152" y="276" font-family="monospace" font-size="9" fill="#fff7e8">DEMO SERIES / ET</text>
+<path d="m123 147 0 146m168-146v146" stroke="#b7bba8" opacity=".3" stroke-width="2"/></svg>

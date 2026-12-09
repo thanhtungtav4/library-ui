@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510"><defs><pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0v31" fill="none" stroke="#a79c7a" opacity=".19"/></pattern><radialGradient id="g"><stop stop-color="#af763b" stop-opacity=".55"/><stop offset="1" stop-color="#b18749" stop-opacity="0"/></radialGradient></defs><ellipse cx="330" cy="274" rx="309" ry="233" fill="url(#g)"/><path d="M32 26h577v432H32z" fill="url(#grid)"/><circle cx="340" cy="252" r="195" fill="none" stroke="#bd9667" opacity=".55"/><circle cx="340" cy="252" r="175" fill="none" stroke="#bd9667" opacity=".38" stroke-dasharray="2 8"/><path d="M55 414h545M92 442h470M330 26v430" stroke="#b68c5d" opacity=".4"/><text x="488" y="71" fill="#e6bd83" font-family="monospace" font-size="14">FIG. 01</text><g transform="translate(260 60) scale(0.83) rotate(13 210 190)">
+<defs><linearGradient id="streetshell"><stop stop-color="#191c18"/><stop offset=".48" stop-color="#52564b"/><stop offset=".68" stop-color="#36392e"/><stop offset="1" stop-color="#161915"/></linearGradient><linearGradient id="streetface" x2=".9" y2="1"><stop stop-color="#fff4da"/><stop offset="1" stop-color="#b9aa8c"/></linearGradient><radialGradient id="streetshadow"><stop stop-color="#141811" stop-opacity=".48"/><stop offset="1" stop-color="#141811" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="211" cy="318" rx="140" ry="22" fill="url(#streetshadow)"/>
+<path d="M153 64h86l31 39 27 16q16 10 16 33v143q0 19-19 19H126q-19 0-19-19V153q0-25 17-39l29-29Z" fill="url(#streetshell)" stroke="#626657" stroke-width="2"/>
+<rect x="148" y="49" width="96" height="35" rx="7" fill="#232620"/>
+<path d="M157 55v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22" stroke="#6a6d61" opacity=".62"/>
+<path d="M141 139h136v148H141z" fill="url(#streetface)"/><path d="M141 228 277 207v80H141Z" fill="#4d623a"/>
+<path d="m150 152 13 0 -8 16 h-12z" fill="#4d623a"/><text x="171" y="166" font-family="sans-serif" font-size="16" font-weight="900" fill="#1d211b">GARAGE 26</text>
+<text x="152" y="202" font-family="sans-serif" font-size="17" font-weight="750" fill="#1d211b">STREET 4T</text>
+<text x="152" y="258" font-family="sans-serif" font-size="29" font-weight="900" fill="#fff7e8">10W-40</text>
+<text x="152" y="276" font-family="monospace" font-size="9" fill="#fff7e8">DEMO SERIES / ET</text>
+<path d="m123 147 0 146m168-146v146" stroke="#b7bba8" opacity=".3" stroke-width="2"/></g><g transform="translate(57 66) scale(1.07) rotate(-9 210 190)">
+<defs><linearGradient id="scootershell"><stop stop-color="#191c18"/><stop offset=".48" stop-color="#52564b"/><stop offset=".68" stop-color="#36392e"/><stop offset="1" stop-color="#161915"/></linearGradient><linearGradient id="scooterface" x2=".9" y2="1"><stop stop-color="#fff4da"/><stop offset="1" stop-color="#b9aa8c"/></linearGradient><radialGradient id="scootershadow"><stop stop-color="#141811" stop-opacity=".48"/><stop offset="1" stop-color="#141811" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="211" cy="318" rx="140" ry="22" fill="url(#scootershadow)"/>
+<path d="M153 64h86l31 39 27 16q16 10 16 33v143q0 19-19 19H126q-19 0-19-19V153q0-25 17-39l29-29Z" fill="url(#scootershell)" stroke="#626657" stroke-width="2"/>
+<rect x="148" y="49" width="96" height="35" rx="7" fill="#232620"/>
+<path d="M157 55v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22m9-22v22" stroke="#6a6d61" opacity=".62"/>
+<path d="M141 139h136v148H141z" fill="url(#scooterface)"/><path d="M141 228 277 207v80H141Z" fill="#95451f"/>
+<path d="m150 152 13 0 -8 16 h-12z" fill="#95451f"/><text x="171" y="166" font-family="sans-serif" font-size="16" font-weight="900" fill="#1d211b">GARAGE 26</text>
+<text x="152" y="202" font-family="sans-serif" font-size="17" font-weight="750" fill="#1d211b">CITY SCOOTER</text>
+<text x="152" y="258" font-family="sans-serif" font-size="29" font-weight="900" fill="#fff7e8">10W-30</text>
+<text x="152" y="276" font-family="monospace" font-size="9" fill="#fff7e8">DEMO SERIES / ER</text>
+<path d="m123 147 0 146m168-146v146" stroke="#b7bba8" opacity=".3" stroke-width="2"/></g></svg>

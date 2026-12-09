@@ -1,0 +1,6 @@
+[
+ {"id":"scooter","name":"City Scooter","label":"CITY SCOOTER","kind":"ga","group":"Xe tay ga","grade":"10W-30","color":"#95451f","variants":[{"id":"08","size":"800 ml","price":145000},{"id":"10","size":"1 lít","price":175000}]},
+ {"id":"street","name":"Street 4T","label":"STREET 4T","kind":"so","group":"Xe số / côn tay","grade":"10W-40","color":"#4d623a","variants":[{"id":"08","size":"800 ml","price":135000},{"id":"10","size":"1 lít","price":159000}]},
+ {"id":"touring","name":"Touring 5W","label":"TOURING 5W","kind":"oto","group":"Ô tô","grade":"5W-30","color":"#42576a","variants":[{"id":"10","size":"1 lít","price":235000},{"id":"40","size":"4 lít","price":850000}]},
+ {"id":"sport","name":"Sport 4T","label":"SPORT 4T","kind":"so","group":"Xe số / côn tay","grade":"15W-50","color":"#7c3b35","variants":[{"id":"10","size":"1 lít","price":239000}]}
+]
