@@ -56,6 +56,21 @@ window.TEMPLATES = [
     perf: "QA 100/100 · CSS ~6,1 KB gzip · ảnh hero 149 KB",
     status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
   },
+  {
+    slug: "dau-nhot-01",
+    name: "Dầu nhớt 01 — Catalogue nhà phân phối",
+    category: "shop",
+    tone: "Royal blue · navy · giá đỏ",
+    hasShop: true,
+    pages: ["Trang chủ", "Danh mục", "Danh sách sản phẩm", "Chi tiết sản phẩm", "Hệ thống đại lý", "Tin tức", "Giới thiệu", "Liên hệ", "Lựa chọn sản phẩm"],
+    sections: ["header + mega menu 4 cột", "hero slider chữ HTML", "5 ô danh mục icon line", "carousel dòng cao cấp", "band navy mép lượn sóng", "thẻ sản phẩm + badge Mới", "chi tiết: pill dung tích + nút sàn TMĐT + tab thông số", "lọc đại lý theo tỉnh", "tin tức badge ngày tròn", "footer xanh + stack nổi hotline/Zalo"],
+    previewPc: "dau-nhot-01/preview-pc.png",
+    cardSmall: "dau-nhot-01/card-384.webp",
+    cardLarge: "dau-nhot-01/card-768.webp",
+    previewUrl: "dau-nhot-01/dist/index.html",
+    perf: "QA 100/100 · CSS ~6 KB gzip · ảnh hero 70 KB",
+    status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
+  },
   // Ví dụ một mục hoàn chỉnh (xoá comment để dùng khi có mẫu thật):
   // {
   //   slug: "nha-khoa-01",

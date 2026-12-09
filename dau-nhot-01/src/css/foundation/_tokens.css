@@ -1,0 +1,16 @@
+:root {
+  --blue: #1e30a6;
+  --blue-dark: #16237a;
+  --navy: #101e5e;
+  --ink: #22262e;
+  --ink-soft: #5c6470;
+  --line: #e2e6ef;
+  --bg-soft: #f5f6f7;
+  --red: #e30613;
+  --white: #fff;
+  --font-sans: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  --wide: 1280px;
+  --radius: 10px;
+  --shadow: 0 4px 18px rgb(16 30 94 / 9%);
+  --shadow-lg: 0 14px 40px rgb(16 30 94 / 16%);
+}

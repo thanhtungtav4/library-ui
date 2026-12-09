@@ -1,0 +1,122 @@
+/* ---------- Buttons ---------- */
+.c-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  border-radius: 6px; cursor: pointer; font-family: inherit; font-weight: 600;
+  font-size: 0.94rem; padding: 0.72rem 1.6rem; text-decoration: none; border: 0;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.c-btn--blue { background: var(--blue); color: var(--white); }
+.c-btn--blue:hover { background: var(--blue-dark); }
+.c-btn--outline {
+  background: transparent; color: var(--blue);
+  border: 2px solid var(--blue); text-transform: uppercase; letter-spacing: 0.04em;
+}
+.c-btn--outline:hover { background: var(--blue); color: var(--white); }
+.c-btn--outline-light { border-color: rgb(255 255 255 / 55%); color: var(--white); }
+.c-btn--outline-light:hover { background: rgb(255 255 255 / 14%); border-color: var(--white); }
+
+/* ---------- Sections ---------- */
+.c-section { padding: 3.6rem 1.25rem; }
+.c-section--soft { background: var(--bg-soft); }
+.c-wrap { max-width: var(--wide); margin-inline: auto; }
+.c-h2 {
+  text-align: center; text-transform: uppercase;
+  font-size: clamp(1.5rem, 3vw, 2.3rem); margin-bottom: 2.2rem;
+}
+.c-more-row { text-align: center; margin-top: 2.2rem; }
+
+/* ---------- Product card ---------- */
+.c-product {
+  background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 1rem; display: flex; flex-direction: column; gap: 0.55rem; position: relative;
+}
+.c-product__media { position: relative; aspect-ratio: 1; }
+.c-product__media img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; display: block; }
+.c-badge-new {
+  position: absolute; top: -0.4rem; left: -0.4rem; z-index: 2;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: #dbe4f5; color: var(--blue);
+  display: grid; place-items: center; font-size: 0.68rem; font-weight: 600;
+  box-shadow: var(--shadow);
+}
+.c-product__name { font-size: 0.98rem; font-weight: 500; color: var(--ink); line-height: 1.45; }
+.c-product__name a { color: inherit; text-decoration: none; }
+.c-product__name a:hover { color: var(--blue); }
+.c-product__price { color: var(--red); font-weight: 600; font-size: 1.02rem; margin-top: auto; }
+.c-product__price--contact { font-weight: 600; }
+
+/* ---------- Carousel ---------- */
+.c-carousel { position: relative; }
+.c-carousel__track {
+  display: grid; grid-auto-flow: column; gap: 1.2rem;
+  overflow-x: auto; scroll-snap-type: x mandatory; padding: 0.4rem 0.2rem 0.8rem;
+  scrollbar-width: thin;
+}
+.c-carousel__track > * { scroll-snap-align: start; }
+.c-carousel__btn {
+  position: absolute; top: 38%; z-index: 3;
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 1.5px solid var(--line); background: var(--white); color: var(--blue);
+  font-size: 1.3rem; cursor: pointer; box-shadow: var(--shadow); line-height: 1;
+}
+.c-carousel__btn--prev { left: -0.6rem; }
+.c-carousel__btn--next { right: -0.6rem; }
+@media (max-width: 760px) { .c-carousel__btn { display: none; } }
+
+/* ---------- Float stack ---------- */
+.c-float { position: fixed; right: 0.9rem; bottom: 5.2rem; z-index: 80; display: grid; gap: 0.55rem; }
+.c-float a, .c-float button {
+  width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; color: var(--white);
+  font-size: 0.62rem; font-weight: 600; text-decoration: none; box-shadow: var(--shadow-lg);
+}
+.c-float a svg { width: 22px; height: 22px; }
+.c-float__call { background: var(--red); }
+.c-float__fb { background: #1877f2; }
+.c-float__msg { background: #0084ff; }
+.c-float__zalo { background: #0068ff; }
+.c-top {
+  position: fixed; right: 0.9rem; bottom: 1rem; z-index: 80;
+  width: 46px; height: 46px; border-radius: 8px; border: 0; cursor: pointer;
+  background: var(--navy); color: var(--white); font-size: 1.1rem; box-shadow: var(--shadow-lg);
+}
+
+/* ---------- Tabs ---------- */
+.c-tabs { display: flex; gap: 0.5rem; justify-content: center; margin-bottom: 2rem; flex-wrap: wrap; }
+.c-tabs button {
+  border: 0; background: none; cursor: pointer; font: inherit; font-weight: 600;
+  color: var(--ink-soft); padding: 0.6rem 1.2rem; border-bottom: 3px solid transparent;
+}
+.c-tabs button[aria-selected="true"] { color: var(--blue); border-bottom-color: var(--blue); }
+
+/* ---------- Spec table ---------- */
+.c-specs { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.c-specs th, .c-specs td { border: 1px solid var(--line); padding: 0.65rem 1rem; text-align: left; }
+.c-specs th { background: var(--bg-soft); color: var(--blue); width: 220px; font-weight: 600; text-transform: uppercase; font-size: 0.83rem; }
+
+/* ---------- Volume pills ---------- */
+.c-pills { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.c-pills button {
+  border: 1.5px solid var(--line); background: var(--white); border-radius: 8px;
+  padding: 0.45rem 1.1rem; font: inherit; font-weight: 500; cursor: pointer; color: var(--ink);
+}
+.c-pills button[aria-pressed="true"] { border-color: var(--red); color: var(--red); }
+.c-pills button[aria-pressed="true"]::after { content: " ✓"; font-weight: 600; }
+
+/* ---------- Marketplace buttons ---------- */
+.c-market { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+.c-market a {
+  color: var(--white); font-weight: 600; font-size: 0.9rem; text-decoration: none;
+  border-radius: 6px; padding: 0.65rem 1.2rem;
+}
+.c-market__own { background: var(--navy); }
+.c-market__shopee { background: #ee4d2d; }
+.c-market__lazada { background: #f85606; }
+.c-market__tiktok { background: #111; }
+
+/* ---------- Dialog ---------- */
+.c-dialog { border: 0; border-radius: 14px; padding: 2rem; max-width: min(92vw, 430px); width: 100%; box-shadow: var(--shadow-lg); text-align: center; }
+.c-dialog::backdrop { background: rgb(10 16 50 / 55%); }
+.c-dialog h2 { margin-bottom: 0.5rem; }
+.c-dialog p { color: var(--ink-soft); margin-bottom: 1.25rem; }
+.c-dialog__close { position: absolute; top: 0.6rem; right: 0.9rem; border: 0; background: none; font-size: 1.4rem; color: var(--ink-soft); cursor: pointer; }
