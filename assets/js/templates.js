@@ -71,6 +71,21 @@ window.TEMPLATES = [
     perf: "QA 100/100 · CSS ~6 KB gzip · ảnh hero 70 KB",
     status: "ready" // "ready" = sẵn sàng cho khách chọn | "building" = đang dựng
   },
+  {
+    slug: "dau-nhot-02",
+    name: "Dầu nhớt 02 — Garage 26 (Bán lẻ)",
+    category: "shop",
+    tone: "Olive than · hổ phách · tem kỹ thuật",
+    hasShop: true,
+    pages: ["Trang chủ", "Cửa hàng", "4 trang sản phẩm", "Giỏ hàng demo"],
+    sections: ["lọc loại xe và độ nhớt", "tìm theo tên", "chọn dung tích đổi giá", "giỏ cộng tiền và nhớ khi tải lại", "thử xác nhận không gửi đơn"],
+    previewPc: "dau-nhot-02/preview-pc.webp",
+    cardSmall: "dau-nhot-02/card-384.webp",
+    cardLarge: "dau-nhot-02/card-768.webp",
+    previewUrl: "dau-nhot-02/dist/index.html",
+    perf: "QA 100/100 · giỏ demo đã thử trên desktop và mobile",
+    status: "ready"
+  },
   // Ví dụ một mục hoàn chỉnh (xoá comment để dùng khi có mẫu thật):
   // {
   //   slug: "nha-khoa-01",
