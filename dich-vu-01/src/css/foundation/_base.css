@@ -1,0 +1,20 @@
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--ink);
+    transition: background-color .6s var(--ease), color .6s var(--ease);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-weight: 300; line-height: 1.15; }
+  ::selection { background: #111; color: #fff; }
+  :focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}

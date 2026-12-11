@@ -1,0 +1,146 @@
+{
+ "slug": "son-noi-that-01",
+ "groups": [
+  {
+   "name": "HTML & ngữ nghĩa",
+   "max": 20,
+   "score": 20,
+   "items": [
+    {
+     "label": "Mỗi trang đúng 1 thẻ <h1>",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Không trùng id",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Không style/handler inline",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Có lang + viewport mọi trang",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "name": "Ngân sách hiệu năng",
+   "max": 30,
+   "score": 30,
+   "items": [
+    {
+     "label": "CSS gzip ≤ 40 KB",
+     "pts": 8,
+     "ok": true,
+     "detail": "6.8 KB gzip"
+    },
+    {
+     "label": "JS gzip ≤ 15 KB",
+     "pts": 8,
+     "ok": true,
+     "detail": "0.0 KB gzip"
+    },
+    {
+     "label": "Mỗi trang HTML gzip ≤ 50 KB",
+     "pts": 4,
+     "ok": true,
+     "detail": "trang nặng nhất 4.8 KB gzip"
+    },
+    {
+     "label": "Ảnh lớn nhất trang chủ ≤ 150 KB",
+     "pts": 10,
+     "ok": true,
+     "detail": "hero.jpg 144 KB"
+    }
+   ]
+  },
+  {
+   "name": "Ảnh & media",
+   "max": 15,
+   "score": 15,
+   "items": [
+    {
+     "label": "Mọi <img> có alt",
+     "pts": 5,
+     "ok": true,
+     "detail": "28 ảnh"
+    },
+    {
+     "label": "Mọi <img> có width + height",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Ảnh dưới màn hình đầu có loading=lazy",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "name": "Liên kết & điều hướng",
+   "max": 15,
+   "score": 15,
+   "items": [
+    {
+     "label": "Mọi link nội bộ trỏ tới file có thật",
+     "pts": 10,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Mọi trang con tới được từ trang chủ (≤2 click)",
+     "pts": 5,
+     "ok": true,
+     "detail": "trang chưa tới được trong 2 click: "
+    }
+   ]
+  },
+  {
+   "name": "SEO cơ bản",
+   "max": 10,
+   "score": 10,
+   "items": [
+    {
+     "label": "Mỗi trang có <title> riêng",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    },
+    {
+     "label": "Mọi trang có meta description",
+     "pts": 5,
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "name": "JS",
+   "max": 10,
+   "score": 10,
+   "items": [
+    {
+     "label": "node --check qua mọi file JS",
+     "pts": 10,
+     "ok": true,
+     "detail": ""
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "total": 100,
+ "verdict": "Đạt"
+}

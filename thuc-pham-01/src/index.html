@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MÙA — Nhà hàng bếp theo mùa tại TP.HCM</title>
+<meta name="description" content="MÙA (nhà hàng mẫu) — bếp theo mùa tại TP.HCM: thực đơn set trưa và tối thay đổi theo chợ mỗi ngày, đặt bàn trước 21 ngày, ghép rượu theo món.">
+<!-- CSS:BEGIN -->
+<!-- CSS:END -->
+</head>
+<body>
+
+<div class="l-topstrip">Trang chính thức — mua.example</div>
+
+<header class="l-header">
+  <button class="l-burger" type="button" data-open-drawer=".js-drawer-left" aria-label="Mở menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+  </button>
+  <div class="l-header__pair">
+    <button class="l-pair-book" type="button" data-open-drawer=".js-drawer-right">Đặt bàn</button>
+    <a class="l-pair-lang" href="index.html" aria-label="English version">EN</a>
+  </div>
+</header>
+
+<dialog class="l-drawer l-drawer--left js-drawer-left" aria-label="Menu điều hướng">
+  <button class="l-drawer__close js-drawer-close" type="button" aria-label="Đóng menu">✕</button>
+  <div class="l-drawer__in">
+    <p class="l-drawer__logo">MÙA <span>✳</span></p>
+    <nav aria-label="Mục chính">
+      <ul>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#thuc-don">Thực đơn</a></li>
+        <li><a href="#lien-he-dat-ban">Liên hệ &amp; đặt bàn</a></li>
+        <li><a href="#gio-mo-cua">Giờ mở cửa</a></li>
+        <li><a href="#doi-tac">Đối tác</a></li>
+      </ul>
+    </nav>
+    <div class="l-drawer__sub">
+      <ul>
+        <li><a href="thuc-don.html">Thực đơn chi tiết</a></li>
+        <li><a href="ve-nha-hang.html">Về nhà hàng</a></li>
+        <li><a href="dat-ban.html">Đặt bàn</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div class="l-drawer__sub">
+      <ul>
+        <li><a href="#">Cửa hàng</a></li>
+        <li><a href="#">Quán cà phê chị em</a></li>
+        <li><a href="#">Hầm rượu</a></li>
+      </ul>
+    </div>
+    <p class="l-drawer__meta">
+      Báo chí: <a href="mailto:baochi@mua.example">baochi@mua.example</a><br>
+      Tuyển dụng: <a href="mailto:tuyendung@mua.example">tuyendung@mua.example</a><br>
+      <a href="#">Instagram</a>
+    </p>
+  </div>
+</dialog>
+
+<dialog class="l-drawer l-drawer--right js-drawer-right" aria-label="Đặt bàn">
+  <button class="l-drawer__close js-drawer-close" type="button" aria-label="Đóng đặt bàn">✕</button>
+  <div class="l-drawer__in">
+    <h2>Đặt bàn</h2>
+    <p>Chúng tôi mở đặt bàn vào 10h sáng hằng ngày, cho 21 ngày tiếp theo. Mỗi buổi phục vụ tối đa 24 khách; bàn từ 5 khách trở lên vui lòng liên hệ trực tiếp qua email.</p>
+    <p>Nếu không còn bàn trống, bạn có thể đăng ký danh sách chờ — chúng tôi sẽ liên hệ khi có bàn huỷ.</p>
+    <p class="u-mt"><button class="c-btn c-btn--black c-btn--wide js-open-book" type="button">Đặt bàn</button></p>
+    <p class="p-gift">Tặng một bữa tối tại MÙA — <a class="c-ulink" href="dat-ban.html">thẻ quà tặng</a></p>
+  </div>
+</dialog>
+
+<main>
+  <section class="p-hero" aria-label="MÙA — nhà hàng bếp theo mùa">
+    <img src="assets/images/hero.jpg" alt="Đĩa ăn nhỏ trên đá đen trong bóng tối, khói nhẹ bốc lên" width="1600" height="760">
+    <div class="p-hero__cards">
+      <div class="p-hero__card">
+        <div>
+          <h1 class="p-hero__logo">MÙA</h1>
+          <p class="p-hero__star" aria-hidden="true">✳</p>
+        </div>
+      </div>
+      <p class="p-hero__notice">Nhà hàng nghỉ Tết từ 28 tháng Chạp đến hết mùng 5.<br>Mở đặt bàn trở lại vào 10h sáng mùng 6.</p>
+    </div>
+    <a class="p-hero__chevron" href="#gioi-thieu" aria-label="Cuộn xuống nội dung">⌄</a>
+  </section>
+
+  <div class="p-split">
+    <div>
+      <section class="p-block" id="gioi-thieu" data-img="mon-xanh">
+        <div class="p-block__in">
+          <img class="p-block__img" src="assets/images/mon-xanh.jpg" alt="Rau xanh theo mùa trên đĩa gốm tối" width="900" height="1125" loading="lazy">
+          <p class="c-mark" aria-hidden="true">✳</p>
+          <h2 class="c-sectitle">Giới thiệu</h2>
+          <p>MÙA là một nhà hàng nhỏ với 24 chỗ ngồi, nơi thực đơn được viết lại mỗi sáng sau buổi chợ. Chúng tôi nấu theo những gì mùa đang cho: rau vườn Đà Lạt, hải sản theo con nước, thịt từ những nông trại quen.</p>
+          <p>Không có món tủ cố định. Chỉ có một set menu duy nhất cho mỗi buổi, và một niềm tin đơn giản: nguyên liệu đúng mùa thì không cần nhiều kỹ thuật.</p>
+        </div>
+      </section>
+
+      <section class="p-block" id="thuc-don" data-img="noi-that-sang">
+        <div class="p-block__in">
+          <img class="p-block__img" src="assets/images/noi-that-sang.jpg" alt="Không gian nhà hàng sáng với bàn gỗ và ghế đen" width="1200" height="900" loading="lazy">
+          <p class="c-mark" aria-hidden="true">✳</p>
+          <h2 class="c-sectitle">Thực đơn</h2>
+          <h3 class="c-grouptitle">Bữa trưa</h3>
+          <ul class="c-menu">
+            <li><span class="c-menu__name">Set 5 món</span><span class="c-menu__price">850.000</span></li>
+            <li><span class="c-menu__name">Ghép rượu theo món</span><span class="c-menu__price">600.000</span></li>
+          </ul>
+          <h3 class="c-grouptitle u-mt">Bữa tối</h3>
+          <ul class="c-menu">
+            <li><span class="c-menu__name">Set 7 món</span><span class="c-menu__price">1.350.000</span></li>
+            <li><span class="c-menu__name">Ghép rượu theo món</span><span class="c-menu__price">750.000</span></li>
+          </ul>
+          <p class="c-menu__note u-mt">Thực đơn thay đổi theo ngày. Vui lòng báo trước nếu bạn ăn chay hoặc dị ứng thực phẩm — bếp sẽ chuẩn bị set riêng.</p>
+        </div>
+      </section>
+
+      <section class="p-block" id="lien-he-dat-ban" data-img="noi-that-den">
+        <div class="p-block__in">
+          <img class="p-block__img" src="assets/images/noi-that-den.jpg" alt="Quầy bếp mở trong ảnh đen trắng" width="1200" height="900" loading="lazy">
+          <p class="c-mark" aria-hidden="true">✳</p>
+          <h2 class="c-sectitle">Liên hệ &amp; đặt bàn</h2>
+          <p class="p-address"><a class="c-ulink" href="lien-he.html">12 Đường Mẫu, Phường Bến Nghé,<br>Quận 1, TP. Hồ Chí Minh</a></p>
+          <p>Chúng tôi mở đặt bàn vào 10h sáng hằng ngày, cho 21 ngày tiếp theo. Bàn thường hết trong vài phút vào cuối tuần; nếu không đặt được, hãy thử danh sách chờ hoặc bữa trưa các ngày trong tuần.</p>
+          <p class="p-book-btn"><button class="c-btn c-btn--black c-btn--wide js-open-book" type="button">Đặt bàn</button></p>
+          <p class="p-gift">Tặng một bữa tối tại MÙA — <a class="c-ulink" href="dat-ban.html">thẻ quà tặng</a></p>
+        </div>
+      </section>
+
+      <section class="p-block" id="gio-mo-cua" data-img="ghe">
+        <div class="p-block__in">
+          <img class="p-block__img" src="assets/images/ghe.jpg" alt="Ghế gỗ và góc bàn trong ảnh đen trắng" width="900" height="1125" loading="lazy">
+          <p class="c-mark" aria-hidden="true">✳</p>
+          <h2 class="c-sectitle">Giờ mở cửa</h2>
+          <p class="p-hours">thứ hai — thứ sáu<br>12h15 – 14h00 và 19h30 – 23h00<br>nghỉ thứ bảy – chủ nhật</p>
+        </div>
+      </section>
+
+      <section class="p-block" id="doi-tac" data-img="hero">
+        <div class="p-block__in">
+          <p class="c-mark" aria-hidden="true">✳</p>
+          <h2 class="c-sectitle">Nhà làm rượu &amp; đối tác</h2>
+          <p class="p-partners">An Nhiên Farm Đà Lạt Greens Vườn Ông Sáu Hữu Cơ Bình Dương Nông Trại Mây Cà Phê Cầu Đất Trà Shan Tuyết Muối Sa Huỳnh Nước Mắm Phú Quốc Tiêu Phú Quốc Gạo ST25 Sóc Trăng Mật Ong Rừng U Minh Sữa Chua Ba Vì Phô Mai Đà Lạt Bơ Đắk Lắk Hải Sản Côn Đảo Tôm Sú Bạc Liêu Cá Tầm Sa Pa Thịt Bò Wagyu VN Gà Đồi Yên Thế Nấm Hương Sa Pa Măng Khô Tây Bắc Hạt Dổi Điện Biên Mắc Khén Sơn La Quế Trà Bồng Hồi Lạng Sơn Thảo Quả Lào Cai Chanh Muối Bến Tre Dừa Sáp Trà Vinh Sầu Riêng Ri6 Xoài Cát Hoà Lộc Bưởi Da Xanh Cam Sành Hàm Yên Vải Thiều Lục Ngạn Nhãn Lồng Hưng Yên Rượu Vang Ninh Thuận Rượu Cần Hoà Bình Bia Thủ Công Sài Gòn Sake Việt Kombucha Nhà Làm Đồ Gốm Bát Tràng Dao Rèn Đa Sỹ Thớt Gỗ Nghiến Khăn Lanh Mỹ Đức Tre Ép Thanh Hoá Lụa Bảo Lộc Sáp Ong Tự Nhiên Than Binchotan Đá Núi Lửa Muối Tre Hàn Quốc</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="p-stage js-stage" aria-hidden="true">
+      <img src="assets/images/mon-xanh.jpg" alt="" width="900" height="1125" data-img="mon-xanh" class="is-active" loading="lazy">
+      <img src="assets/images/noi-that-sang.jpg" alt="" width="1200" height="900" data-img="noi-that-sang" loading="lazy">
+      <img src="assets/images/noi-that-den.jpg" alt="" width="1200" height="900" data-img="noi-that-den" loading="lazy">
+      <img src="assets/images/ghe.jpg" alt="" width="900" height="1125" data-img="ghe" loading="lazy">
+      <img src="assets/images/hero.jpg" alt="" width="1600" height="760" data-img="hero" loading="lazy">
+    </div>
+  </div>
+</main>
+
+<dialog class="c-dialog js-book-dialog" aria-label="Form đặt bàn">
+  <button class="c-dialog__close js-dialog-close" type="button" aria-label="Đóng">✕</button>
+  <h2>Đặt bàn</h2>
+  <form class="js-book">
+    <div class="c-form-grid">
+      <div class="c-field"><label for="bk-date">Ngày</label><input id="bk-date" name="date" type="date" required></div>
+      <div class="c-field"><label for="bk-time">Giờ</label>
+        <select id="bk-time" name="time" required>
+          <option value="">Chọn giờ</option>
+          <option>12h15</option><option>12h45</option><option>13h15</option>
+          <option>19h30</option><option>20h00</option><option>20h30</option>
+        </select>
+      </div>
+      <div class="c-field"><label for="bk-guests">Số khách</label>
+        <select id="bk-guests" name="guests" required>
+          <option value="">Chọn số khách</option>
+          <option>1 khách</option><option>2 khách</option><option>3 khách</option><option>4 khách</option>
+        </select>
+      </div>
+      <div class="c-field"><label for="bk-name">Tên</label><input id="bk-name" name="name" type="text" required autocomplete="name"></div>
+    </div>
+    <div class="c-field"><label for="bk-phone">Số điện thoại</label><input id="bk-phone" name="phone" type="tel" required autocomplete="tel"></div>
+    <button class="c-btn c-btn--black c-btn--wide" type="submit">Gửi yêu cầu đặt bàn</button>
+  </form>
+</dialog>
+
+<dialog class="c-dialog js-thanks" aria-label="Đã nhận yêu cầu">
+  <button class="c-dialog__close js-dialog-close" type="button" aria-label="Đóng">✕</button>
+  <h2>Đã nhận yêu cầu</h2>
+  <p>Đây là bản demo giao diện. Khi tích hợp thật, nhà hàng sẽ gọi xác nhận bàn trong vòng 2 giờ làm việc.</p>
+  <button class="c-btn c-btn--black js-dialog-close" type="button">Đóng</button>
+</dialog>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

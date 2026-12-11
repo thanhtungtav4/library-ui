@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KIẾN MỞ — Studio kiến trúc | Dự án kiến trúc, nội thất, cảnh quan</title>
+<meta name="description" content="KIẾN MỞ (studio mẫu) — kiến trúc, nội thất, cảnh quan, quy hoạch và sản phẩm: bảo tàng, trường học, nhà ở, hạ tầng khắp Việt Nam.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="l-splash" aria-hidden="true"><span class="l-splash__logo">Kiến Mở</span></div>
+
+<aside class="l-menu" aria-label="Menu chính">
+  <div class="l-menu__head">
+    <span class="l-logo"><span class="l-logo__mark">K</span>Kiến Mở</span>
+    <button class="l-menu__close js-menu-close" type="button" aria-label="Đóng menu">×</button>
+  </div>
+  <nav aria-label="Điều hướng chính">
+    <ul>
+      <li><a href="index.html" aria-current="page">Dự án</a></li>
+      <li><a href="tin-tuc.html">Tin tức</a></li>
+      <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+      <li><a href="gioi-thieu.html#ben-vung">Bền vững</a></li>
+      <li><a href="doi-ngu.html">Đội ngũ</a></li>
+      <li><a href="doi-ngu.html#tuyen-dung">Tuyển dụng</a></li>
+      <li><a href="lien-he.html">Liên hệ</a></li>
+    </ul>
+  </nav>
+  <p class="l-menu__foot">TP.HCM · Hà Nội · Đà Nẵng</p>
+</aside>
+
+<aside class="l-filter" aria-label="Lọc dự án">
+  <div class="l-filter__head">
+    <span class="c-label">Lọc dự án</span>
+    <button class="l-filter__close js-filter-close" type="button" aria-label="Đóng bộ lọc">×</button>
+  </div>
+  <input class="l-filter__search js-filter-search" type="search" placeholder="Địa điểm / dự án" aria-label="Tìm dự án theo địa điểm hoặc tên">
+  <ul class="l-filter__sectors">
+    <li><button class="l-filter__sector is-active" type="button" data-sector="tat-ca"><span class="c-plus" aria-hidden="true">+</span>Tất cả</button></li>
+    <li>
+      <button class="l-filter__sector" type="button" data-sector="kien-truc" aria-expanded="false"><span class="c-plus" aria-hidden="true">+</span>Kiến trúc</button>
+      <ul class="l-filter__subs" hidden>
+        <li><button class="l-filter__sub is-active" type="button" data-type="tat-ca">Tất cả</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="van-hoa">Văn hoá</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="giao-duc">Giáo dục</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="lam-viec">Làm việc</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="luu-tru">Lưu trú</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="nha-o">Nhà ở</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="ha-tang">Hạ tầng</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="the-thao">Thể thao</button></li>
+        <li><button class="l-filter__sub" type="button" data-type="y-te">Y tế</button></li>
+      </ul>
+    </li>
+    <li><button class="l-filter__sector" type="button" data-sector="noi-that"><span class="c-plus" aria-hidden="true">+</span>Nội thất</button></li>
+    <li><button class="l-filter__sector" type="button" data-sector="canh-quan"><span class="c-plus" aria-hidden="true">+</span>Cảnh quan</button></li>
+    <li><button class="l-filter__sector" type="button" data-sector="quy-hoach"><span class="c-plus" aria-hidden="true">+</span>Quy hoạch</button></li>
+    <li><button class="l-filter__sector" type="button" data-sector="san-pham"><span class="c-plus" aria-hidden="true">+</span>Sản phẩm</button></li>
+  </ul>
+  <p class="l-filter__count js-filter-count" aria-live="polite">12 dự án</p>
+</aside>
+
+<div class="l-page">
+<header class="l-header">
+  <div class="l-header__in">
+    <button class="l-burger js-menu-open" type="button" aria-label="Mở menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <a class="l-logo" href="index.html" aria-label="KIẾN MỞ — trang chủ">
+      <span class="l-logo__mark">K</span>Kiến Mở <small>Architecture</small>
+    </a>
+    <button class="l-filter-btn js-filter-open" type="button" aria-label="Lọc dự án" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16l-6.2 7.2V19l-3.6 2v-8.8Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <h1 class="u-visually-hidden">KIẾN MỞ — Dự án kiến trúc, nội thất, cảnh quan, quy hoạch và sản phẩm</h1>
+  <section class="p-feed js-feed" aria-label="Danh sách dự án">
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="van-hoa" data-search="Bảo tàng Sông Hồng HÀ NỘI, VIỆT NAM"><div class="c-project__media"><img src="assets/images/bao-tang.jpg" alt="Bảo tàng Sông Hồng với mái cong như sóng nước bên bờ sông" width="1200" height="900"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 9c3.3-3 6.7-3 10 0s6.7 3 10 0v2.6c-3.3 3-6.7 3-10 0s-6.7-3-10 0Z"/><path d="M4 14h2v6H4zm5 0h2v6H9zm5 0h2v6h-2zm5 0h2v6h-2z"/></svg></span><span><h3>Bảo tàng Sông Hồng</h3><span class="c-project__loc">HÀ NỘI, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="giao-duc" data-search="Trường học Xanh ĐÀ LẠT, VIỆT NAM"><div class="c-project__media"><img src="assets/images/truong-hoc.jpg" alt="Trường học bậc thang phủ cỏ xanh giữa đồi thông Đà Lạt" width="1200" height="900"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20v-4h4.5v-4H12V8h4.5V4H21v16Z"/></svg></span><span><h3>Trường học Xanh</h3><span class="c-project__loc">ĐÀ LẠT, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="nha-o" data-search="Tháp Vườn Treo TP. HỒ CHÍ MINH, VIỆT NAM"><div class="c-project__media"><img src="assets/images/thap-vuon.jpg" alt="Tháp căn hộ với vườn treo xoắn quanh mặt đứng" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 21V4h6v17Z"/><circle cx="7" cy="8" r="2.4"/><circle cx="17" cy="12" r="2.4"/><circle cx="7" cy="16" r="2"/></svg></span><span><h3>Tháp Vườn Treo</h3><span class="c-project__loc">TP. HỒ CHÍ MINH, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="ha-tang" data-search="Cầu Ánh Sáng ĐÀ NẴNG, VIỆT NAM"><div class="c-project__media"><img src="assets/images/cau.jpg" alt="Cầu đi bộ dây văng trắng bắc qua vịnh lúc hoàng hôn" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13M3 16h18M12 5 4 16M12 5l8 11M12 9l-5 7M12 9l5 7M5 20c2-1.4 4-1.4 6 0s4 1.4 6 0 3-1.2 4-.6"/></svg></span><span><h3>Cầu Ánh Sáng</h3><span class="c-project__loc">ĐÀ NẴNG, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="quy-hoach" data-type="" data-search="Chợ Nổi Mới CẦN THƠ, VIỆT NAM"><div class="c-project__media"><img src="assets/images/cho-noi.jpg" alt="Chợ nổi với mái che tre nhẹ trên sông Mekong lúc bình minh" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 3 9h18Z"/><path d="M5 11h14l-2.2 5H7.2Z"/><path d="M3 19c2-1.4 4-1.4 6 0s4 1.4 6 0 4-1.4 6 0v2c-2-1.4-4-1.4-6 0s-4 1.4-6 0-4-1.4-6 0Z"/></svg></span><span><h3>Chợ Nổi Mới</h3><span class="c-project__loc">CẦN THƠ, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="van-hoa" data-search="Nhà hát Biển NHA TRANG, VIỆT NAM"><div class="c-project__media"><img src="assets/images/nha-hat.jpg" alt="Nhà hát vỏ sò trắng bên bờ biển Nha Trang" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c4.5 0 8 3.4 8.6 8L12 21 3.4 11C4 6.4 7.5 3 12 3Z"/><path d="M12 6v12" stroke="#111" stroke-width="1.6"/></svg></span><span><h3>Nhà hát Biển</h3><span class="c-project__loc">NHA TRANG, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="quy-hoach" data-type="" data-search="Khu ở Làng Trong Phố HUẾ, VIỆT NAM"><div class="c-project__media"><img src="assets/images/lang-trong-pho.jpg" alt="Khu ở thấp tầng quanh sân làng xanh ở Huế" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 12 8 7l5 5v8H3Z"/><path d="M13 14l4-3.6L21 14v6h-8Z"/></svg></span><span><h3>Khu ở Làng Trong Phố</h3><span class="c-project__loc">HUẾ, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="giao-duc" data-search="Thư viện Mây QUY NHƠN, VIỆT NAM"><div class="c-project__media"><img src="assets/images/thu-vien.jpg" alt="Thư viện khối mây trắng với sân đọc hướng biển" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-8.95A6 6 0 0 1 18 8.6 4.8 4.8 0 0 1 17.5 18Z"/></svg></span><span><h3>Thư viện Mây</h3><span class="c-project__loc">QUY NHƠN, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="noi-that" data-type="" data-search="Không gian làm việc Tổ Ong TP. HỒ CHÍ MINH, VIỆT NAM"><div class="c-project__media"><img src="assets/images/noi-that.jpg" alt="Nội thất văn phòng với cầu thang điêu khắc và cây xanh" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 21v-3.5h4.2V14h4.3v-3.5h4.3V7H20v-3.5h1.5V21Z"/></svg></span><span><h3>Không gian làm việc Tổ Ong</h3><span class="c-project__loc">TP. HỒ CHÍ MINH, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="canh-quan" data-type="" data-search="Công viên Bờ Sông BIÊN HOÀ, VIỆT NAM"><div class="c-project__media"><img src="assets/images/cong-vien.jpg" alt="Công viên ven sông với đường dạo uốn lượn và vườn mưa" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="5.5"/><path d="M11 12h2v6h4v2H7v-2h4Z"/></svg></span><span><h3>Công viên Bờ Sông</h3><span class="c-project__loc">BIÊN HOÀ, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="san-pham" data-type="" data-search="Ghế Tre Uốn HỘI AN, VIỆT NAM"><div class="c-project__media"><img src="assets/images/ghe-tre.jpg" alt="Ghế thư giãn tre uốn thủ công trên nền trắng" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3v9h10M7 12l-2 9M17 12l2 9M7 16h10"/></svg></span><span><h3>Ghế Tre Uốn</h3><span class="c-project__loc">HỘI AN, VIỆT NAM</span></span></div></a>
+        <a class="c-project" href="du-an-chi-tiet.html" data-sector="kien-truc" data-type="the-thao" data-search="Nhà thi đấu Gió Mùa HẢI PHÒNG, VIỆT NAM"><div class="c-project__media"><img src="assets/images/nha-thi-dau.jpg" alt="Nhà thi đấu mái lưới gỗ và tường kính" width="1200" height="900" loading="lazy"></div><div class="c-project__meta"><span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9Z"/><path d="M3 16h18v2H3zm2 4h14v1.6H5z"/></svg></span><span><h3>Nhà thi đấu Gió Mùa</h3><span class="c-project__loc">HẢI PHÒNG, VIỆT NAM</span></span></div></a>
+  </section>
+  <p class="p-feed-empty js-feed-empty" hidden>Không có dự án nào khớp bộ lọc — thử xoá từ khoá hoặc chọn ngành khác.</p>
+</main>
+
+<footer class="l-footer">
+  <div class="l-footer__acc">
+    <button type="button" aria-expanded="false">Email <span class="c-plus" aria-hidden="true">+</span></button>
+    <div class="l-footer__panel" hidden>
+      <ul>
+        <li><span class="l-footer__label">Dự án mới</span><a href="lien-he.html">duan@kienmo.example</a></li>
+        <li><span class="l-footer__label">Báo chí</span><a href="lien-he.html">baochi@kienmo.example</a></li>
+        <li><span class="l-footer__label">Thuyết trình</span><a href="lien-he.html">thuyettrinh@kienmo.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="l-footer__acc">
+    <button type="button" aria-expanded="false">Văn phòng <span class="c-plus" aria-hidden="true">+</span></button>
+    <div class="l-footer__panel" hidden>
+      <div class="l-footer__grid">
+        <div><span class="l-footer__label">TP. Hồ Chí Minh</span>12 Đường Mẫu, Quận 1<br>028 0000 0000<br>hcm@kienmo.example</div>
+        <div><span class="l-footer__label">Hà Nội</span>34 Phố Mẫu, Hoàn Kiếm<br>024 0000 0000<br>hn@kienmo.example</div>
+        <div><span class="l-footer__label">Đà Nẵng</span>56 Đường Mẫu, Hải Châu<br>0236 000 000<br>dn@kienmo.example</div>
+      </div>
+    </div>
+  </div>
+  <div class="l-footer__acc">
+    <button type="button" aria-expanded="false">Mạng xã hội <span class="c-plus" aria-hidden="true">+</span></button>
+    <div class="l-footer__panel" hidden>
+      <ul>
+        <li><a href="lien-he.html">Instagram</a></li>
+        <li><a href="lien-he.html">LinkedIn</a></li>
+        <li><a href="lien-he.html">Facebook</a></li>
+        <li><a href="lien-he.html">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="l-footer__acc">
+    <button type="button" aria-expanded="false">Pháp lý <span class="c-plus" aria-hidden="true">+</span></button>
+    <div class="l-footer__panel" hidden>
+      <ul>
+        <li><a href="lien-he.html">Chính sách riêng tư</a></li>
+        <li><a href="lien-he.html">Điều khoản sử dụng</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="l-footer__bar">
+    <span>© 2026 Kiến Mở — Giao diện mẫu</span>
+    <button class="l-footer__top js-top" type="button">Về đầu trang ↑</button>
+  </div>
+</footer>
+</div>
+
+<dialog class="c-dialog js-thanks" aria-label="Đã nhận thông tin">
+  <button class="c-dialog__close js-thanks-close" type="button" aria-label="Đóng">×</button>
+  <h2>Đã nhận thông tin!</h2>
+  <p>Đây là bản demo giao diện — khi tích hợp, studio sẽ phản hồi trong vài ngày làm việc.</p>
+  <button class="c-btn js-thanks-close" type="button">Đóng</button>
+</dialog>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

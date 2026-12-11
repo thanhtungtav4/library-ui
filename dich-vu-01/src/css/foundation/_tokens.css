@@ -1,0 +1,33 @@
+@layer tokens {
+  :root {
+    --font: "Be Vietnam Pro", "Helvetica Neue", Arial, sans-serif;
+    --edge: 48px;
+    --gutter: 28px;
+    --ease: cubic-bezier(.22, .61, .36, 1);
+  }
+  body {
+    --bg: #ffffff;
+    --ink: #111111;
+    --sub: #9a9a9a;
+    --faint: #c9c9c9;
+    --line: #e5e5e5;
+  }
+  body.mode-text, body.is-dark {
+    --bg: #0a0a0a;
+    --ink: #ffffff;
+    --sub: #8a8a8a;
+    --faint: #555555;
+    --line: #2a2a2a;
+  }
+  body.is-dark { --bg: #0d0d0d; --sub: #9a9a9a; }
+  body.mode-human {
+    --bg: #d8d8d5;
+    --ink: #111111;
+    --sub: #6f6f6c;
+    --faint: #a9a9a5;
+    --line: #c2c2be;
+  }
+  @media (max-width: 860px) {
+    :root { --edge: 20px; --gutter: 16px; }
+  }
+}

@@ -1,0 +1,14 @@
+@layer utility {
+  .u-visually-hidden {
+    position: absolute; width: 1px; height: 1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .u-center { text-align: center; }
+  .u-mt { margin-top: clamp(40px, 6vw, 72px); }
+  .u-note { color: var(--sage-deep); font-size: .9375rem; }
+  .u-reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+  .u-reveal.is-in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .u-reveal { opacity: 1; transform: none; }
+  }
+}

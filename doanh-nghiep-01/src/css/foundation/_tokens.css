@@ -1,0 +1,16 @@
+:root {
+  --ink: #111;
+  --grey: #8a8a8a;
+  --grey-dark: #555;
+  --line: #e6e6e6;
+  --bg-soft: #f7f7f5;
+  --white: #fff;
+  --pastel-yellow: #f2d16b;
+  --pastel-pink: #e8a0a8;
+  --pastel-blue: #7fb3d5;
+  --pastel-green: #a8c8a0;
+  --font-sans: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  --pad-x: clamp(1.25rem, 5vw, 5rem);
+  --menu-w: min(300px, 84vw);
+  --filter-w: min(340px, 88vw);
+}

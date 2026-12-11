@@ -1,0 +1,18 @@
+/* ---------- Trang con: cùng hệ typographic ---------- */
+.p-page { padding: 10.5rem 1.25rem 7.5rem; }
+.p-narrow { max-width: 680px; margin-inline: auto; }
+.p-narrow--wide { max-width: 860px; }
+.p-page h1.c-sectitle { margin-bottom: 3.4rem; }
+.p-page p { font-size: 13.5px; line-height: 1.9; margin-bottom: 1.15rem; }
+.p-page__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin: 2.6rem 0; display: block; }
+.p-page__img--bw { filter: grayscale(1); }
+.p-menu-group { margin-bottom: 3.6rem; }
+.p-menu-group .c-grouptitle { text-align: left; }
+.p-quote { font-style: italic; text-align: center; font-size: 15px; line-height: 2; margin: 3rem auto; max-width: 540px; }
+.p-map {
+  margin-top: 3rem; border: 1px solid var(--ink); background: var(--drawer);
+  min-height: 300px; display: grid; place-items: center; text-align: center; padding: 2rem;
+  font-size: 13px; line-height: 1.9;
+}
+.p-map b { display: block; font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.5rem; font-weight: 500; }
+.p-contact-lines { text-align: center; line-height: 2.2; font-size: 14px; }

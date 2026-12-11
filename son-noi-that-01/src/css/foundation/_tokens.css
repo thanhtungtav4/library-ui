@@ -1,0 +1,16 @@
+:root {
+  --bg: #f7f5f0;
+  --paper: #fff;
+  --ink: #2f3a40;
+  --ink-soft: #5d6a70;
+  --slate: #3d4a52;
+  --slate-dark: #2e383f;
+  --sage: #93a8a4;
+  --line: #d9ddda;
+  --star: #00b67a;
+  --font-display: "Noto Serif Display", "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  --wide: 1320px;
+  --radius: 10px;
+  --shadow: 0 10px 34px rgb(47 58 64 / 12%);
+}

@@ -1,0 +1,15 @@
+body {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img { height: auto; }
+
+a { color: var(--ink); }
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+::selection { background: var(--ink); color: var(--paper); }

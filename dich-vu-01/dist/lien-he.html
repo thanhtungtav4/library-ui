@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liên hệ — TRỤC Studio | Bắt đầu một dự án</title>
+<meta name="description" content="Liên hệ TRỤC Studio (mẫu) để bắt đầu dự án nhận diện, website, đồ họa hoặc phim. Email hello@trucstudio.example hoặc gửi biểu mẫu yêu cầu.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="l-header">
+  <div class="l-header__in">
+    <a class="l-logo" href="index.html" aria-label="TRỤC Studio — trang chủ">
+      <svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 4h32v9H24.5v29h-9V13H4Z"/><path d="M8.5 8.5h23v2h-10.5v27h-2v-27H8.5Z"/></svg>
+    </a>
+    <nav class="l-nav" aria-label="Điều hướng chính">
+      <ul>
+        <li><a href="index.html">Dự án</a></li>
+        <li><a href="ve-studio.html">Về studio</a></li>
+        <li><a href="quy-trinh.html">Quy trình</a></li>
+        <li><a href="lien-he.html" aria-current="page">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <button class="l-lang" type="button">Tiếng Việt <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m1 1 4 4 4-4"/></svg></button>
+    <button class="l-burger js-mmenu-open" type="button" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="l-mmenu js-mmenu" aria-hidden="true">
+  <div class="l-mmenu__top">
+    <svg viewBox="0 0 40 46" width="34" height="39" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 4h32v9H24.5v29h-9V13H4Z"/><path d="M8.5 8.5h23v2h-10.5v27h-2v-27H8.5Z"/></svg>
+    <button class="l-mmenu__close js-mmenu-close" type="button" aria-label="Đóng menu">×</button>
+  </div>
+  <nav aria-label="Menu di động">
+    <a href="index.html">Dự án</a>
+    <a href="ve-studio.html">Về studio</a>
+    <a href="quy-trinh.html">Quy trình</a>
+    <a href="lien-he.html">Liên hệ</a>
+  </nav>
+  <p class="l-mmenu__lang">Tiếng Việt / English</p>
+</div>
+
+<main>
+<section class="p-contact-hero">
+  <h1>Làm mới<br>cách nhìn,<br>cùng nhau.</h1>
+  <a class="p-circle-btn" href="quy-trinh.html">Quy trình</a>
+</section>
+
+<section class="p-contact">
+  <div class="p-contact__rail">
+    <p class="c-label">Liên hệ</p>
+    <a class="p-contact__mail c-ulink" href="mailto:hello@trucstudio.example">hello@trucstudio.example</a>
+    <p class="c-label">Mạng xã hội</p>
+    <ul class="p-contact__social">
+      <li><span>Facebook :</span> <a class="c-ulink" href="lien-he.html">trucstudio</a></li>
+      <li><span>Instagram :</span> <a class="c-ulink" href="lien-he.html">truc.studio</a></li>
+      <li><span>Behance :</span> <a class="c-ulink" href="lien-he.html">trucstudio</a></li>
+      <li><span>LinkedIn :</span> <a class="c-ulink" href="lien-he.html">truc-studio</a></li>
+    </ul>
+  </div>
+  <form class="js-contact-form js-lead" novalidate>
+    <div class="c-field">
+      <label for="f-topic">Chủ đề yêu cầu<span class="c-req" aria-hidden="true"></span></label>
+      <select id="f-topic" name="topic" required>
+        <option value="">Chọn chủ đề</option>
+        <option>Nhận diện thương hiệu</option>
+        <option>Website / Ứng dụng</option>
+        <option>Đồ họa / Bao bì</option>
+        <option>Phim / Nội dung</option>
+        <option>Khác</option>
+      </select>
+    </div>
+    <div class="c-field">
+      <label for="f-name">Họ và tên<span class="c-req" aria-hidden="true"></span></label>
+      <input id="f-name" name="name" type="text" placeholder="Nguyễn Văn A" autocomplete="name" required>
+    </div>
+    <div class="c-field">
+      <label for="f-company">Tên công ty</label>
+      <input id="f-company" name="company" type="text" placeholder="Công ty của bạn" autocomplete="organization">
+    </div>
+    <div class="c-field">
+      <label for="f-email">Địa chỉ email<span class="c-req" aria-hidden="true"></span></label>
+      <input id="f-email" name="email" type="email" placeholder="ban@congty.vn" autocomplete="email" required>
+    </div>
+    <div class="c-field">
+      <label for="f-phone">Số điện thoại</label>
+      <input id="f-phone" name="phone" type="tel" placeholder="09xx xxx xxx" autocomplete="tel">
+    </div>
+    <div class="c-field">
+      <label for="f-detail">Nội dung yêu cầu<span class="c-req" aria-hidden="true"></span></label>
+      <textarea id="f-detail" name="detail" placeholder="Kể cho studio nghe về dự án của bạn…" required></textarea>
+    </div>
+    <label class="c-check">
+      <input type="checkbox" name="agree" required>
+      <span>Tôi đồng ý với chính sách riêng tư và việc studio liên hệ lại về yêu cầu này.</span>
+    </label>
+    <button class="c-send js-send" type="submit" disabled>Gửi yêu cầu</button>
+  </form>
+</section>
+
+</main>
+
+<footer class="l-footer">
+  <div class="l-footer__offices">
+    <div>
+      <p class="l-footer__city">TP.HCM</p>
+      <p class="l-footer__addr">Tầng 4, 128 Nguyễn Huệ<br>Phường Bến Nghé, Quận 1<br><a href="mailto:hello@trucstudio.example">hello@trucstudio.example</a></p>
+    </div>
+    <div>
+      <p class="l-footer__city">Hà Nội</p>
+      <p class="l-footer__addr">Số 9, ngõ 12 Đào Tấn<br>Phường Ngọc Khánh, Ba Đình<br><a href="mailto:hanoi@trucstudio.example">hanoi@trucstudio.example</a></p>
+    </div>
+  </div>
+  <div class="l-footer__bottom">
+    <a href="lien-he.html">Chính sách riêng tư</a>
+    <nav class="l-footer__social" aria-label="Mạng xã hội">
+      <a href="lien-he.html">Facebook</a>
+      <a href="lien-he.html">Instagram</a>
+      <a href="lien-he.html">Behance</a>
+      <a href="lien-he.html">LinkedIn</a>
+    </nav>
+    <p class="l-footer__copy">© 2026 TRỤC Studio — thương hiệu và dự án mẫu, dùng để trình diễn giao diện.</p>
+  </div>
+</footer>
+
+<dialog class="c-dialog js-thanks" aria-labelledby="thanks-title">
+  <div class="c-dialog__in">
+    <button class="c-dialog__close js-thanks-close" type="button" aria-label="Đóng">×</button>
+    <h2 id="thanks-title">Cảm ơn bạn</h2>
+    <p>Studio đã nhận được yêu cầu mẫu. Đây là bản trình diễn giao diện — khi tích hợp thật, biểu mẫu sẽ gửi về hộp thư của studio.</p>
+  </div>
+</dialog>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

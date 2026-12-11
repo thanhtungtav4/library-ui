@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đặt lịch thăm khám — RÊU Dental Studio</title>
+<meta name="description" content="Đặt lịch tại RÊU Dental Studio (mẫu): chẩn đoán toàn diện 2.800.000đ/60 phút hoặc vệ sinh chuyên sâu từ 1.100.000đ.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="l-header">
+  <div class="l-header__in">
+    <a class="l-logo" href="index.html" aria-label="RÊU Dental Studio — trang chủ">
+      <svg class="l-logo__mark" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M2 42 20 12l9 14 8-18 25 34"/></svg>
+      <span class="l-logo__word"><span class="l-logo__name">RÊU</span><span class="l-logo__tag">Dental Studio</span></span>
+    </a>
+    <nav aria-label="Điều hướng chính">
+      <ul class="l-nav">
+        <li><a href="index.html#ve-studio">Về studio</a></li>
+        <li><a href="index.html#portfolio">Portfolio</a></li>
+        <li><a href="index.html#dich-vu">Dịch vụ</a></li>
+        <li><a href="index.html#doi-ngu">Đội ngũ</a></li>
+        <li><a href="index.html#bang-gia">Bảng giá</a></li>
+        <li><a href="index.html#hoi-dap">Hỏi đáp</a></li>
+        <li><a href="index.html#lien-he">Liên hệ</a></li>
+        <li class="l-nav__progress js-nav-progress" aria-hidden="true"><i></i></li>
+      </ul>
+    </nav>
+    <span class="l-lang">VI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    <button class="l-burger js-mmenu-open" type="button" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<dialog class="l-mmenu js-mmenu" aria-label="Menu điều hướng">
+  <div class="l-mmenu__in">
+    <div class="l-mmenu__top">
+      <span class="l-logo__name">RÊU</span>
+      <button class="l-mmenu__close js-mmenu-close" type="button" aria-label="Đóng menu">✕</button>
+    </div>
+    <nav aria-label="Menu di động">
+      <a href="index.html#ve-studio">Về studio</a>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#dich-vu">Dịch vụ</a>
+      <a href="index.html#doi-ngu">Đội ngũ</a>
+      <a href="index.html#bang-gia">Bảng giá</a>
+      <a href="index.html#hoi-dap">Hỏi đáp</a>
+      <a href="index.html#lien-he">Liên hệ</a>
+      <a href="dat-lich.html">Đặt lịch thăm khám</a>
+    </nav>
+    <p class="l-mmenu__foot">RÊU Dental Studio (mẫu) · 1900 6789 · xinchao@reu.example</p>
+  </div>
+</dialog>
+
+<main>
+  <section class="p-booking">
+    <div class="p-booking__in">
+      <h1>Đặt lịch thăm khám</h1>
+      <p class="p-booking__sub">Chọn buổi hẹn đầu tiên của bạn. Đội ngũ điều phối sẽ gọi xác nhận trong giờ làm việc và chuẩn bị phòng riêng cho bạn.</p>
+      <form class="p-booking__form js-booking-form">
+        <fieldset>
+          <legend class="p-booking__legend">1 · Chọn dịch vụ buổi đầu</legend>
+          <label class="p-choice">
+            <span class="p-choice__text">
+              <span class="p-choice__name">Chẩn đoán toàn diện</span>
+              <span class="p-choice__meta">2.800.000đ · 60 phút · khám, chụp phim, quét 3D, kế hoạch điều trị</span>
+            </span>
+            <input type="radio" name="service" value="Chẩn đoán toàn diện" checked>
+          </label>
+          <label class="p-choice">
+            <span class="p-choice__text">
+              <span class="p-choice__name">Vệ sinh &amp; chăm sóc răng</span>
+              <span class="p-choice__meta">từ 1.100.000đ · 60 phút · lấy cao răng, đánh bóng, tư vấn chăm sóc</span>
+            </span>
+            <input type="radio" name="service" value="Vệ sinh &amp; chăm sóc răng">
+          </label>
+        </fieldset>
+        <div class="p-booking__fields">
+          <div>
+            <label for="bk-name">Họ và tên</label>
+            <input id="bk-name" name="name" type="text" autocomplete="name" required placeholder="Nguyễn Văn A">
+          </div>
+          <div>
+            <label for="bk-phone">Số điện thoại</label>
+            <input id="bk-phone" name="phone" type="tel" autocomplete="tel" required placeholder="09xx xxx xxx">
+          </div>
+          <div>
+            <label for="bk-date">Ngày mong muốn</label>
+            <input id="bk-date" name="date" type="date" required>
+          </div>
+          <div>
+            <label for="bk-time">Khung giờ</label>
+            <select id="bk-time" name="time">
+              <option>Buổi sáng (8:30 – 11:30)</option>
+              <option>Buổi chiều (13:30 – 17:00)</option>
+              <option>Buổi tối (17:00 – 19:30)</option>
+            </select>
+          </div>
+          <div class="p-booking__wide">
+            <label for="bk-note">Điều bạn đang quan tâm (không bắt buộc)</label>
+            <textarea id="bk-note" name="note" rows="3" placeholder="Ví dụ: răng thưa, muốn tìm hiểu veneer…"></textarea>
+          </div>
+        </div>
+        <p class="p-booking__submit">
+          <button class="c-pill c-pill--deep" type="submit">Tiếp tục đặt lịch</button>
+        </p>
+        <p class="p-booking__note">Đây là biểu mẫu mẫu — khi tích hợp, lịch hẹn sẽ đồng bộ với hệ thống quản lý phòng khám và gửi xác nhận tự động.</p>
+      </form>
+    </div>
+  </section>
+
+  <dialog class="c-dialog js-thanks" aria-label="Đặt lịch thành công (bản demo)">
+    <div class="c-dialog__in">
+      <button class="c-dialog__close js-thanks-close" type="button" aria-label="Đóng">✕</button>
+      <h2>Hẹn gặp bạn tại RÊU</h2>
+      <p>Yêu cầu đặt lịch <strong class="js-thanks-service">Chẩn đoán toàn diện</strong> đã được ghi nhận (bản demo). Đội ngũ điều phối sẽ gọi xác nhận trong giờ làm việc. Cảm ơn bạn đã tin tưởng.</p>
+      <button class="c-pill c-pill--deep js-thanks-close" type="button">Đã hiểu</button>
+    </div>
+  </dialog>
+
+</main>
+<footer class="l-footer">
+  <div class="l-footer__in">
+    <div class="l-footer__brand">
+      <p class="l-footer__word" aria-hidden="true">RÊU</p>
+      <p class="l-footer__tag">Dental Studio</p>
+    </div>
+    <div class="l-footer__cols">
+      <div>
+        <h3>Liên hệ</h3>
+        <p><a href="tel:19006789">1900 6789</a><br><a href="mailto:xinchao@reu.example">xinchao@reu.example</a></p>
+      </div>
+      <div>
+        <h3>Địa chỉ</h3>
+        <p>14 Đường Mẫu, Phường Bến Nghé,<br>Quận 1, TP. Hồ Chí Minh (mẫu)</p>
+      </div>
+      <div>
+        <h3>Giờ làm việc</h3>
+        <p>Thứ hai – Thứ bảy: 8:30 – 19:30<br>Chủ nhật: theo lịch hẹn trước</p>
+      </div>
+      <div>
+        <h3>Trang dịch vụ</h3>
+        <ul>
+          <li><a href="dich-vu-chi-tiet.html">Veneer sứ</a></li>
+          <li><a href="bang-gia.html">Bảng giá</a></li>
+          <li><a href="doi-ngu.html">Đội ngũ</a></li>
+          <li><a href="dat-lich.html">Đặt lịch thăm khám</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Mạng xã hội</h3>
+        <ul>
+          <li><a href="index.html">Facebook</a></li>
+          <li><a href="index.html">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="l-footer__legal">
+    <span>2026 © RÊU Dental Studio (thương hiệu mẫu)</span>
+    <a href="index.html">Chính sách bảo mật</a>
+    <span>Ảnh trên trang là ảnh mẫu — thay bằng ảnh thật khi tích hợp.</span>
+  </div>
+</footer>
+
+<dialog class="c-profile js-profile" aria-label="Tiểu sử thành viên đội ngũ">
+  <div class="c-profile__in">
+    <div class="c-profile__top">
+      <span class="c-profile__label">● Tiểu sử</span>
+      <button class="c-profile__close js-profile-close" type="button" aria-label="Đóng tiểu sử">✕</button>
+    </div>
+    <div class="c-profile__grid">
+      <div>
+        <img class="js-profile-img" src="assets/images/portrait-1.jpg" alt="Chân dung thành viên đội ngũ" width="800" height="1000" loading="lazy">
+        <h2 class="c-profile__name js-profile-name">BS. Nguyễn Thanh Hà</h2>
+        <p class="c-profile__role js-profile-role">Giám đốc chuyên môn</p>
+      </div>
+      <div class="c-profile__bio js-profile-bio"></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="c-dialog js-demo" aria-label="Phim giới thiệu (bản demo)">
+  <div class="c-dialog__in">
+    <button class="c-dialog__close js-demo-close" type="button" aria-label="Đóng">✕</button>
+    <h2>Phim giới thiệu studio</h2>
+    <p>Đây là vị trí video trong bản mẫu. Khi tích hợp, video giới thiệu thật của phòng khám sẽ phát tại đây.</p>
+    <button class="c-pill c-pill--deep js-demo-close" type="button">Đã hiểu</button>
+  </div>
+</dialog>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

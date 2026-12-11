@@ -1,0 +1,7 @@
+.u-visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+.u-center { text-align: center; }
+.u-mt { margin-top: 1.6rem; }
+.u-pt0 { padding-top: 0; }

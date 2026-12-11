@@ -1,0 +1,21 @@
+@layer tokens {
+  :root {
+    --deep: #031a10;
+    --deep-2: #06231a;
+    --mint: #dcebd8;
+    --mint-soft: #e7f1e2;
+    --sage: #7fa79b;
+    --sage-deep: #5c7263;
+    --gold: #b98a4a;
+    --cream: #f2f7ee;
+    --contour: #2e4a3a;
+    --ink: #0c2418;
+    --line: rgba(3, 26, 16, .16);
+    --line-light: rgba(242, 247, 238, .25);
+    --font-display: "Noto Serif Display", "Times New Roman", serif;
+    --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+    --frame: 1290px;
+    --gutter: clamp(20px, 6vw, 96px);
+    --section-pad: clamp(72px, 11vw, 176px);
+  }
+}

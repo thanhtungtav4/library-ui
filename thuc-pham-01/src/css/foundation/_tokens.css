@@ -1,0 +1,8 @@
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --drawer: #f1f2f0;
+  --line: #d9dbd6;
+  --muted: #6d7069;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+}

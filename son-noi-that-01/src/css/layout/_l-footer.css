@@ -1,0 +1,33 @@
+.l-footer { background: var(--paper); border-top: 1px solid var(--line); }
+.l-footer__grid {
+  max-width: var(--wide); margin-inline: auto; padding: 3.4rem 1.5rem 2.6rem;
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2.4rem;
+}
+.l-footer__brand p { color: var(--ink-soft); font-size: 0.93rem; margin-top: 0.9rem; max-width: 320px; }
+.l-footer h3 { font-size: 1.05rem; font-family: var(--font-sans); font-weight: 600; margin-bottom: 1rem; }
+.l-footer ul { list-style: none; display: grid; gap: 0.6rem; font-size: 0.93rem; }
+.l-footer ul a { color: var(--ink-soft); text-decoration: none; }
+.l-footer ul a:hover { color: var(--ink); text-decoration: underline; }
+.l-pay { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.l-pay span {
+  border: 1px solid var(--line); border-radius: 6px; padding: 0.3rem 0.7rem;
+  font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); background: var(--bg);
+}
+.l-footer__bar {
+  max-width: var(--wide); margin-inline: auto; padding: 0 1.5rem 1.6rem;
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-size: 0.8rem; color: var(--ink-soft);
+}
+.l-footer__bar a { color: var(--ink-soft); text-decoration: none; margin-left: 1.2rem; }
+.l-footer__bar a:hover { text-decoration: underline; }
+
+/* Dải hoa văn giấy dán tường — pattern nguyên bản vẽ bằng SVG inline (data URI) */
+.l-wallpaper-strip {
+  height: 84px;
+  background-color: #e7dfd0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='84' viewBox='0 0 72 84'%3E%3Cg fill='none' stroke='%2393a8a4' stroke-width='1.4'%3E%3Cpath d='M36 8c7 10 7 20 0 30-7-10-7-20 0-30Z'/%3E%3Cpath d='M36 46c7 10 7 20 0 30-7-10-7-20 0-30Z'/%3E%3Ccircle cx='36' cy='42' r='2.6' fill='%23b4654a' stroke='none'/%3E%3Cpath d='M0 23c6 3 12 3 18 0M54 23c6 3 12 3 18 0M0 61c6 3 12 3 18 0M54 61c6 3 12 3 18 0'/%3E%3Ccircle cx='0' cy='42' r='2' fill='%2393a8a4' stroke='none'/%3E%3Ccircle cx='72' cy='42' r='2' fill='%2393a8a4' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+@media (max-width: 900px) { .l-footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .l-footer__grid { grid-template-columns: 1fr; } }

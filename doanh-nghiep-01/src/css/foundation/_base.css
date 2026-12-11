@@ -1,0 +1,31 @@
+html, body { overflow-x: clip; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--white);
+}
+
+img { height: auto; display: block; }
+
+h1, h2, h3 { font-weight: 500; line-height: 1.25; }
+
+a { color: var(--ink); }
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* Push layout: menu/filter panels slide in and push the page sideways */
+.l-page {
+  min-height: 100dvh;
+  background: var(--white);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+body.is-menu-open .l-page { transform: translateX(var(--menu-w)); }
+body.is-filter-open .l-page { transform: translateX(calc(-1 * var(--filter-w))); }
+
+@media (prefers-reduced-motion: reduce) {
+  .l-page, .l-menu, .l-filter { transition: none; }
+}

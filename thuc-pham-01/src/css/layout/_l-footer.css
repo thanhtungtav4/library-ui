@@ -1,0 +1,11 @@
+/* Footer tối giản — chỉ trang con (trang chủ kết thúc sau khối đối tác như bản gốc) */
+.l-footer {
+  border-top: 1px solid var(--line);
+  padding: 2.6rem 1.25rem 3rem;
+  text-align: center; font-size: 12.5px; line-height: 2;
+}
+.l-footer__logo { font-size: 20px; letter-spacing: 0.42em; margin-bottom: 0.8rem; }
+.l-footer nav { display: flex; gap: 1.6rem; justify-content: center; flex-wrap: wrap; margin-bottom: 0.8rem; }
+.l-footer nav a { text-decoration: none; text-transform: uppercase; letter-spacing: 0.14em; font-size: 11.5px; }
+.l-footer nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.l-footer p { color: var(--muted); }

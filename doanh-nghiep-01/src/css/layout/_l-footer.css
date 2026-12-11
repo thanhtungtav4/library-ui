@@ -1,0 +1,33 @@
+.l-footer {
+  border-top: 1px solid var(--line);
+  margin-top: 5.5rem;
+  padding: 0 var(--pad-x) 2.2rem;
+}
+.l-footer__acc { border-bottom: 1px solid var(--line); }
+.l-footer__acc > button {
+  width: 100%; border: 0; background: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1.05rem 0; font: inherit; color: var(--ink);
+  font-size: 1.05rem; font-weight: 500; text-align: left;
+}
+.l-footer__acc > button .c-plus { color: var(--grey); font-size: 1.2rem; transition: transform 0.25s; }
+.l-footer__acc > button[aria-expanded="true"] .c-plus { transform: rotate(45deg); }
+.l-footer__panel { padding: 0 0 1.4rem; color: var(--grey-dark); font-size: 0.95rem; }
+.l-footer__panel[hidden] { display: none; }
+.l-footer__panel ul { list-style: none; display: grid; gap: 0.55rem; }
+.l-footer__panel a { color: var(--ink); text-decoration: none; }
+.l-footer__panel a:hover { text-decoration: underline; }
+.l-footer__label {
+  display: block; color: var(--grey); font-size: 0.72rem;
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.15rem;
+}
+.l-footer__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.6rem; }
+.l-footer__bar {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  padding-top: 1.4rem; color: var(--grey); font-size: 0.82rem;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.l-footer__top {
+  border: 0; background: none; cursor: pointer; font: inherit;
+  color: var(--ink); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.82rem; font-weight: 500;
+}
