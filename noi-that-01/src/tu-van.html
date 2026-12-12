@@ -1,0 +1,22 @@
+    <section class="l-wrap p-intro" aria-labelledby="contact-title">
+      <div><p class="c-kicker"><span></span> Bắt đầu một dự án</p><h1 id="contact-title">Nói về căn nhà<br><em>của bạn.</em></h1></div>
+      <div class="p-intro__aside"><p>Chưa cần bản vẽ hoàn chỉnh. Một vài kích thước và mô tả cách bạn muốn dùng căn phòng đã đủ để bắt đầu.</p></div>
+    </section>
+    <section class="l-wrap p-case p-contact" aria-labelledby="form-title">
+      <div><p class="c-kicker"><span></span> Trước buổi hẹn</p><h2>Chuẩn bị gì?</h2><ul class="c-prep"><li>Kích thước hoặc sơ đồ mặt bằng nếu có.</li><li>Những thứ cần cất và thiết bị định dùng.</li><li>Thời điểm dự kiến hoàn thiện.</li></ul><a class="c-link" href="index.html#quy-trinh">Xem quy trình <span class="c-arrow" aria-hidden="true"></span></a></div>
+      <div class="c-form-card">
+        <h2 id="form-title">Thử form tư vấn</h2>
+        <p id="demo-note">Bản demo. Chỉ dùng dữ liệu giả; không gửi hay lưu thông tin.</p>
+        <noscript><p>Bật JavaScript để thử form demo.</p></noscript>
+        <form method="dialog" autocomplete="off" data-demo-form aria-describedby="demo-note" hidden>
+          <label for="project">Loại công trình</label>
+          <select id="project" required><option value="">Chọn một mục</option><option value="bep">Bếp</option><option value="tu">Tủ đóng riêng</option><option value="ca-nha">Nội thất nhiều phòng</option></select>
+          <label for="size">Kích thước dự kiến <small>(không bắt buộc)</small></label>
+          <input id="size" maxlength="80" placeholder="Ví dụ: bếp dài 3 m">
+          <label for="brief">Nhu cầu giả lập</label>
+          <textarea id="brief" rows="4" required minlength="10" maxlength="300" placeholder="Ví dụ: cần thêm chỗ cất nồi và khu sơ chế"></textarea>
+          <button class="c-btn" type="submit">Thử gửi yêu cầu <span class="c-arrow" aria-hidden="true"></span></button>
+        </form>
+        <p class="c-confirm" data-demo-result role="status" hidden>Đã thử form thành công. Không có dữ liệu nào được gửi hoặc lưu.</p>
+      </div>
+    </section>

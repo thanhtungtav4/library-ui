@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Hẹn tư vấn nội thất | Xưởng Nếp Mộc</title>
+  <meta name="description" content="Xem quy trình làm việc và thử form tư vấn trong mẫu website xưởng mộc. Không thu thông tin thật.">
+  <meta name="theme-color" content="#f3eee4">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="u-skip" href="#main">Đến nội dung chính</a>
+  <header class="l-header">
+    <div class="l-wrap l-nav">
+      <a class="c-brand" href="index.html" aria-label="Nếp Mộc, trang chủ">
+        <img src="assets/mark.svg" alt="" width="34" height="34" decoding="async">
+        <span>Nếp Mộc<small>Xưởng nội thất</small></span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <a href="du-an.html">Công trình</a>
+        <a href="index.html#quy-trinh">Quy trình</a>
+        <a href="tu-van.html" aria-current="page">Hẹn tư vấn <span class="c-arrow" aria-hidden="true"></span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="l-wrap p-intro" aria-labelledby="contact-title">
+      <div><p class="c-kicker"><span></span> Bắt đầu một dự án</p><h1 id="contact-title">Nói về căn nhà<br><em>của bạn.</em></h1></div>
+      <div class="p-intro__aside"><p>Chưa cần bản vẽ hoàn chỉnh. Một vài kích thước và mô tả cách bạn muốn dùng căn phòng đã đủ để bắt đầu.</p></div>
+    </section>
+    <section class="l-wrap p-case p-contact" aria-labelledby="form-title">
+      <div><p class="c-kicker"><span></span> Trước buổi hẹn</p><h2>Chuẩn bị gì?</h2><ul class="c-prep"><li>Kích thước hoặc sơ đồ mặt bằng nếu có.</li><li>Những thứ cần cất và thiết bị định dùng.</li><li>Thời điểm dự kiến hoàn thiện.</li></ul><a class="c-link" href="index.html#quy-trinh">Xem quy trình <span class="c-arrow" aria-hidden="true"></span></a></div>
+      <div class="c-form-card">
+        <h2 id="form-title">Thử form tư vấn</h2>
+        <p id="demo-note">Bản demo. Chỉ dùng dữ liệu giả; không gửi hay lưu thông tin.</p>
+        <noscript><p>Bật JavaScript để thử form demo.</p></noscript>
+        <form method="dialog" autocomplete="off" data-demo-form aria-describedby="demo-note" hidden>
+          <label for="project">Loại công trình</label>
+          <select id="project" required><option value="">Chọn một mục</option><option value="bep">Bếp</option><option value="tu">Tủ đóng riêng</option><option value="ca-nha">Nội thất nhiều phòng</option></select>
+          <label for="size">Kích thước dự kiến <small>(không bắt buộc)</small></label>
+          <input id="size" maxlength="80" placeholder="Ví dụ: bếp dài 3 m">
+          <label for="brief">Nhu cầu giả lập</label>
+          <textarea id="brief" rows="4" required minlength="10" maxlength="300" placeholder="Ví dụ: cần thêm chỗ cất nồi và khu sơ chế"></textarea>
+          <button class="c-btn" type="submit">Thử gửi yêu cầu <span class="c-arrow" aria-hidden="true"></span></button>
+        </form>
+        <p class="c-confirm" data-demo-result role="status" hidden>Đã thử form thành công. Không có dữ liệu nào được gửi hoặc lưu.</p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="l-footer">
+    <div class="l-wrap l-foot">
+      <p class="c-brand">Nếp Mộc <span>·</span> <small>Xưởng nội thất</small></p>
+      <p>Website mẫu cho xưởng mộc. Hình ảnh và công trình là minh hoạ.</p>
+      <a href="index.html">Về trang chủ <span class="c-arrow" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
